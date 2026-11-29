@@ -6,6 +6,7 @@
   },
   "sample": 111,
   "updatedAt": null,
+  "activeAvg": 1.387,
   "lastEvaluation": {
     "at": "2026-11-29T04:05:48.055Z",
     "tips": {
@@ -30,6 +31,5 @@
       "bestLogLoss": 0.968
     }
   },
-  "activeAvg": 1.387,
   "history": []
 }
