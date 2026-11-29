@@ -97,7 +97,8 @@
     1340524918,
     1340525769,
     1340526620,
-    1340528322
+    1340528322,
+    1340524067
   ],
   "teams": {
     "FC Bayern München": {
@@ -469,23 +470,23 @@
       }
     },
     "RB Leipzig": {
-      "matchesSeen": 9,
+      "matchesSeen": 10,
       "players": {
-        "M. Vandevoordt": 8,
-        "D. Raum": 8,
-        "M. Estève": 3,
-        "W. Orbán": 9,
+        "M. Vandevoordt": 9,
+        "D. Raum": 9,
+        "M. Estève": 4,
+        "W. Orbán": 10,
         "R. Baku": 5,
-        "E. Banzuzi": 9,
+        "E. Banzuzi": 10,
         "N. Seiwald": 1,
-        "N. El Aynaoui": 9,
-        "A. Nusa": 8,
-        "C. Nkunku": 5,
+        "N. El Aynaoui": 10,
+        "A. Nusa": 9,
+        "C. Nkunku": 6,
         "J. Bakayoko": 1,
-        "Rômulo": 5,
-        "B. Gruda": 6,
+        "Rômulo": 6,
+        "B. Gruda": 7,
         "C. Lukeba": 6,
-        "B. Henrichs": 3,
+        "B. Henrichs": 4,
         "A. Ouédraogo": 1,
         "T. Gomis": 3,
         "A. MaksimoviÄ": 2,
@@ -497,19 +498,19 @@
       }
     },
     "SC Freiburg": {
-      "matchesSeen": 10,
+      "matchesSeen": 11,
       "players": {
-        "M. Backhaus": 9,
+        "M. Backhaus": 10,
         "J. Makengo": 9,
-        "P. Lienhart": 9,
-        "M. Ginter": 9,
-        "P. Treu": 8,
-        "Y. Engelhardt": 8,
-        "M. Eggestein": 9,
-        "D. Scherhant": 9,
-        "Y. Suzuki": 7,
-        "J. Beste": 9,
-        "I. Matanović": 7,
+        "P. Lienhart": 10,
+        "M. Ginter": 10,
+        "P. Treu": 9,
+        "Y. Engelhardt": 9,
+        "M. Eggestein": 10,
+        "D. Scherhant": 10,
+        "Y. Suzuki": 8,
+        "J. Beste": 10,
+        "I. Matanović": 8,
         "Mio Backhaus": 1,
         "Jordy Makengo": 1,
         "Philipp Lienhart": 1,
@@ -524,7 +525,7 @@
         "K. Goto": 1,
         "P. Osterhage": 1,
         "L. Höler": 3,
-        "L. Kübler": 1
+        "L. Kübler": 2
       }
     },
     "FC Augsburg": {

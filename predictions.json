@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 11,
   "nextMatchday": 12,
-  "generatedAt": "2026-11-29T14:05:02.409Z",
+  "generatedAt": "2026-11-29T15:35:02.541Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.376,
-        "draw": 0.263,
-        "away": 0.361
+        "home": 0.603,
+        "draw": 0.195,
+        "away": 0.203
       },
-      "tip": "0:1",
-      "tipExpectedPoints": 1.036,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.519,
       "valueBet": {
         "market": "1x2",
-        "selection": "Heimsieg",
+        "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.6,
-        "ourProbability": 0.376,
-        "edgePct": 1.2
+        "bookmakerOdds": 14,
+        "ourProbability": 0.203,
+        "edgePct": 13.7
       },
       "homeForm": [
         "N",
@@ -131,12 +131,16 @@
         "S"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "J. Makengo"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "C. Lukeba"
+        ]
       }
     },
     {
@@ -145,19 +149,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.495,
-        "draw": 0.225,
-        "away": 0.28
+        "home": 0.49,
+        "draw": 0.23,
+        "away": 0.279
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.287,
+      "tipExpectedPoints": 1.295,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 3.6,
-        "ourProbability": 0.28,
-        "edgePct": 1.6
+        "ourProbability": 0.279,
+        "edgePct": 1.7
       },
       "homeForm": [
         "S",
@@ -275,11 +279,11 @@
       "awayTeam": "1. FSV Mainz 05",
       "probabilities": {
         "home": 0.633,
-        "draw": 0.182,
-        "away": 0.184
+        "draw": 0.184,
+        "away": 0.182
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.567,
+      "tipExpectedPoints": 1.588,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
