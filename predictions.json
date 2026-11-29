@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 11,
   "nextMatchday": 12,
-  "generatedAt": "2026-11-29T13:35:02.603Z",
+  "generatedAt": "2026-11-29T14:05:02.409Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,9 +102,9 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.373,
-        "draw": 0.262,
-        "away": 0.365
+        "home": 0.376,
+        "draw": 0.263,
+        "away": 0.361
       },
       "tip": "0:1",
       "tipExpectedPoints": 1.036,
@@ -112,9 +112,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.65,
-        "ourProbability": 0.373,
-        "edgePct": 1.5
+        "bookmakerOdds": 2.6,
+        "ourProbability": 0.376,
+        "edgePct": 1.2
       },
       "homeForm": [
         "N",

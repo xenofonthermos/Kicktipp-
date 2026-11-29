@@ -4,7 +4,7 @@ Erstellt am 2026-11-29. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | SC Freiburg – RB Leipzig | 0:1 | 37% / 26% / 37% |
+| Bundesliga | SC Freiburg – RB Leipzig | 0:1 | 38% / 26% / 36% |
 | Bundesliga | TSG Hoffenheim – FC Augsburg | 2:1 | 50% / 23% / 28% |
 | Bundesliga | Borussia Dortmund – Bayer 04 Leverkusen | 2:1 | 50% / 23% / 27% |
 | Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 82% / 11% / 7% |
