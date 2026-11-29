@@ -4,12 +4,12 @@ Erstellt am 2026-11-29. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | TSG Hoffenheim – FC Augsburg | 2:1 | 45% / 24% / 30% |
-| Bundesliga | Borussia Dortmund – Bayer 04 Leverkusen | 2:1 | 49% / 23% / 28% |
-| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 82% / 11% / 7% |
+| Bundesliga | TSG Hoffenheim – FC Augsburg | 2:1 | 46% / 24% / 30% |
+| Bundesliga | Borussia Dortmund – Bayer 04 Leverkusen | 2:1 | 50% / 23% / 27% |
+| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 81% / 11% / 8% |
 | Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 2:1 | 63% / 18% / 18% |
 | Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:0 | 72% / 15% / 13% |
-| Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 52% / 23% / 26% |
+| Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 53% / 22% / 25% |
 | Bundesliga | FC Augsburg – 1. FC Köln | 2:1 | 49% / 23% / 27% |
 | Bundesliga | 1. FC Union Berlin – Hamburger SV | 1:0 | 40% / 26% / 34% |
 | Bundesliga | Eintracht Frankfurt – SV Werder Bremen | 2:1 | 49% / 23% / 28% |
