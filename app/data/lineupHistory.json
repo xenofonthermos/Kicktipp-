@@ -98,7 +98,8 @@
     1340525769,
     1340526620,
     1340528322,
-    1340524067
+    1340524067,
+    1340523216
   ],
   "teams": {
     "FC Bayern München": {
@@ -292,27 +293,27 @@
       }
     },
     "TSG Hoffenheim": {
-      "matchesSeen": 10,
+      "matchesSeen": 11,
       "players": {
-        "O. Baumann": 10,
+        "O. Baumann": 11,
         "Bernardo": 3,
         "A. Hajdari": 3,
         "O. Kabak": 9,
-        "V. Coufal": 9,
+        "V. Coufal": 10,
         "W. Burger": 9,
-        "L. Avdullahu": 10,
-        "A. Daghim": 7,
-        "P. Wimmer": 2,
+        "L. Avdullahu": 11,
+        "A. Daghim": 8,
+        "P. Wimmer": 3,
         "A. Hložek": 7,
-        "B. Conté": 5,
-        "M. Rots": 7,
-        "T. Lemperle": 6,
-        "K. Machida": 7,
+        "B. Conté": 6,
+        "M. Rots": 8,
+        "T. Lemperle": 7,
+        "K. Machida": 8,
         "Max Moerstedt": 1,
         "F. Asllani": 6,
         "R. Hranáč": 1,
-        "A. Prass": 4,
-        "A. Kramarić": 3,
+        "A. Prass": 5,
+        "A. Kramarić": 4,
         "Natnael Abraha": 1
       }
     },
@@ -529,19 +530,19 @@
       }
     },
     "FC Augsburg": {
-      "matchesSeen": 10,
+      "matchesSeen": 11,
       "players": {
-        "F. Dahmen": 9,
-        "C. Brackelmann": 6,
+        "F. Dahmen": 10,
+        "C. Brackelmann": 7,
         "C. Matsima": 8,
         "Noahkai Kai Daniel Banks": 3,
-        "Hennes Behrens": 10,
-        "F. Rieder": 9,
+        "Hennes Behrens": 11,
+        "F. Rieder": 10,
         "H. Massengo": 8,
-        "M. Wolf": 6,
-        "R. Fellhauer": 8,
+        "M. Wolf": 7,
+        "R. Fellhauer": 9,
         "A. Ibrahimović": 7,
-        "M. Gregoritsch": 6,
+        "M. Gregoritsch": 7,
         "M. Kömür": 1,
         "Finn Dahmen": 1,
         "Calvin Brackelmann": 1,
@@ -553,14 +554,14 @@
         "Robin Fellhauer": 1,
         "Anton Kade": 1,
         "Michael Gregoritsch": 1,
-        "Abdulay Bah": 4,
+        "Abdulay Bah": 5,
         "Seol Young-Woo": 1,
         "Rodrigo Ribeiro": 3,
-        "A. Kade": 4,
+        "A. Kade": 5,
         "J. Gouweleeuw": 2,
-        "Y. Keitel": 3,
+        "Y. Keitel": 4,
         "T. Schnitzer": 1,
-        "A. Claude-Maurice": 1
+        "A. Claude-Maurice": 2
       }
     },
     "Jahn Regensburg": {
