@@ -5,7 +5,7 @@ Erstellt am 2026-11-30. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
 | Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 82% / 11% / 7% |
-| Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 2:1 | 63% / 19% / 18% |
+| Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 2:1 | 64% / 18% / 18% |
 | Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:0 | 73% / 15% / 13% |
 | Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 54% / 22% / 24% |
 | Bundesliga | FC Augsburg – 1. FC Köln | 2:1 | 52% / 22% / 26% |
