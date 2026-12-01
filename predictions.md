@@ -1,17 +1,17 @@
 # Bundesliga-Prognose – Spieltag 11–12
 
-Erstellt am 2026-11-30. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-01. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 82% / 11% / 7% |
+| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 81% / 12% / 8% |
 | Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 2:1 | 64% / 18% / 18% |
 | Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:0 | 73% / 15% / 13% |
-| Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 55% / 22% / 23% |
+| Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 56% / 21% / 23% |
 | Bundesliga | FC Augsburg – 1. FC Köln | 2:1 | 53% / 22% / 26% |
 | Bundesliga | 1. FC Union Berlin – Hamburger SV | 1:0 | 41% / 27% / 33% |
 | Bundesliga | Eintracht Frankfurt – SV Werder Bremen | 2:1 | 49% / 23% / 28% |
-| Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 15% / 18% / 68% |
+| Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 14% / 18% / 68% |
 | Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 21% / 20% / 59% |
 | 3. Liga | Fortuna Düsseldorf – SV Wehen Wiesbaden | 1:2 | 21% / 20% / 59% |
 
