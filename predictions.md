@@ -1,19 +1,29 @@
-# Bundesliga-Prognose – Spieltag 11–12
+# Bundesliga-Prognose – Spieltag 12–13
 
-Erstellt am 2026-12-01. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-02. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 81% / 12% / 8% |
+| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 82% / 11% / 7% |
 | Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 2:1 | 64% / 18% / 18% |
-| Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:0 | 73% / 15% / 13% |
-| Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 56% / 21% / 23% |
+| Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:0 | 73% / 15% / 12% |
+| Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 55% / 21% / 24% |
 | Bundesliga | FC Augsburg – 1. FC Köln | 2:1 | 53% / 22% / 26% |
 | Bundesliga | 1. FC Union Berlin – Hamburger SV | 1:0 | 41% / 27% / 33% |
 | Bundesliga | Eintracht Frankfurt – SV Werder Bremen | 2:1 | 49% / 23% / 28% |
 | Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 14% / 18% / 68% |
 | Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 21% / 20% / 59% |
+| Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 23% |
+| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 65% / 18% / 17% |
+| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 17% / 15% |
+| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 24% / 22% / 54% |
+| Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 45% / 24% / 31% |
+| Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 31% / 24% / 45% |
+| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 34% / 26% / 40% |
+| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 19% / 60% |
+| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 30% / 25% / 46% |
 | 3. Liga | Fortuna Düsseldorf – SV Wehen Wiesbaden | 1:2 | 21% / 20% / 59% |
+| 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 78% / 13% / 8% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
 
