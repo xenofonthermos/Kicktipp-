@@ -65,6 +65,8 @@ jobs:
 
       - name: Ergebnis veröffentlichen
         if: steps.gate.outputs.run == 'true'
+        # Ein hängendes git pull/push soll nicht bis zum Job-Timeout die Concurrency-Gruppe blockieren.
+        timeout-minutes: 10
         run: |
           cp app/output/predictions.json predictions.json
           cp app/output/predictions.md predictions.md
@@ -75,8 +77,34 @@ jobs:
             echo "Keine Änderungen, nichts zu committen."
           else
             git commit -m "Automatische Prognose-Aktualisierung ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
-            git pull --rebase
-            git push
+            # Am 2026-12-03 lehnte GitHub einen Push ab ("remote: fatal error in commit_refs_rules"),
+            # obwohl das Repo weder Rulesets noch Branchschutz hat; vermutlich ein vorübergehender
+            # Serverfehler. Pull- und Push-Fehler werden deshalb bis zu 5-mal wiederholt.
+            # Ein Rebase-Konflikt bricht sofort ab, weil eine Wiederholung ihn nicht löst.
+            gepusht=false
+            for versuch in 1 2 3 4 5; do
+              if git pull --rebase; then
+                if git push; then
+                  gepusht=true
+                  break
+                fi
+                echo "::warning::Push-Versuch $versuch von 5 fehlgeschlagen."
+              elif [ -d "$(git rev-parse --git-path rebase-merge)" ] || [ -d "$(git rev-parse --git-path rebase-apply)" ]; then
+                git rebase --abort || echo "::error::git rebase --abort ist fehlgeschlagen."
+                echo "::error::Rebase fehlgeschlagen (vermutlich Konflikt mit dem Stand auf GitHub), kein Push."
+                exit 1
+              else
+                echo "::warning::Pull-Versuch $versuch von 5 fehlgeschlagen."
+              fi
+              if [ "$versuch" -lt 5 ]; then
+                echo "Neuer Versuch in $((versuch * 15)) s."
+                sleep $((versuch * 15))
+              fi
+            done
+            if [ "$gepusht" != true ]; then
+              echo "::error::Veröffentlichen nach 5 Versuchen fehlgeschlagen."
+              exit 1
+            fi
           fi
 
       # Kette: nur nach erfolgreichem Lauf (sonst keine Endlosschleife bei Fehlern, der stündliche
