@@ -27,12 +27,16 @@ jobs:
     timeout-minutes: 358
     steps:
       - name: Repo auschecken
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Node.js einrichten
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: "24"
+          # Ab v5 cacht setup-node automatisch, sobald package.json npm als Paketmanager angibt
+          # (packageManager oder devEngines.packageManager).
+          # Das Projekt hat keine Abhängigkeiten und kein Lockfile, daher ausdrücklich aus.
+          package-manager-cache: false
 
       # Plant den Lauf (src/gate.js, nur OpenLigaDB): sofort rechnen, bis 55/25 Min. vor einem Anstoß
       # warten, nur überbrücken oder nichts tun — und ob danach der nächste Lauf angestoßen wird.
