@@ -1,22 +1,22 @@
 # Bundesliga-Prognose – Spieltag 12–13
 
-Erstellt am 2026-12-03. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-04. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 83% / 11% / 6% |
+| Bundesliga | FC Bayern München – SC Paderborn 07 | 2:0 | 84% / 11% / 6% |
 | Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 2:1 | 64% / 18% / 18% |
 | Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:0 | 73% / 15% / 13% |
 | Bundesliga | SC Freiburg – TSG Hoffenheim | 2:1 | 55% / 22% / 23% |
-| Bundesliga | FC Augsburg – 1. FC Köln | 2:1 | 53% / 23% / 25% |
+| Bundesliga | FC Augsburg – 1. FC Köln | 2:1 | 53% / 22% / 25% |
 | Bundesliga | 1. FC Union Berlin – Hamburger SV | 1:0 | 41% / 27% / 33% |
 | Bundesliga | Eintracht Frankfurt – SV Werder Bremen | 2:1 | 50% / 23% / 27% |
 | Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 14% / 18% / 68% |
 | Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 21% / 20% / 59% |
 | Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 23% |
-| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 65% / 18% / 17% |
-| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 17% / 15% |
-| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 54% |
+| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 65% / 18% / 18% |
+| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 16% / 15% |
+| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 24% / 22% / 54% |
 | Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 45% / 24% / 31% |
 | Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 31% / 24% / 45% |
 | Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 34% / 26% / 40% |

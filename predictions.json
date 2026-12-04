@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-03T17:02:15.350Z",
+  "generatedAt": "2026-12-04T09:11:21.901Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "FC Bayern München",
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
-        "home": 0.829,
+        "home": 0.835,
         "draw": 0.108,
-        "away": 0.063
+        "away": 0.056
       },
       "tip": "2:0",
-      "tipExpectedPoints": 2.015,
+      "tipExpectedPoints": 2.067,
       "valueBet": {
         "market": "1x2",
         "selection": "Remis",
         "bookmaker": "Tipico",
         "bookmakerOdds": 10,
         "ourProbability": 0.108,
-        "edgePct": 1.3
+        "edgePct": 1.4
       },
       "homeForm": [
         "S",
@@ -274,19 +274,19 @@
       "homeTeam": "FC Augsburg",
       "awayTeam": "1. FC Köln",
       "probabilities": {
-        "home": 0.525,
-        "draw": 0.225,
+        "home": 0.531,
+        "draw": 0.218,
         "away": 0.25
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.393,
+      "tipExpectedPoints": 1.382,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2,
-        "ourProbability": 0.525,
-        "edgePct": 5.2
+        "bookmakerOdds": 1.95,
+        "ourProbability": 0.531,
+        "edgePct": 4.6
       },
       "homeForm": [
         "U",
@@ -532,9 +532,9 @@
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.646,
-        "draw": 0.182,
-        "away": 0.172
+        "home": 0.647,
+        "draw": 0.179,
+        "away": 0.175
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.615,
@@ -542,9 +542,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 6.2,
-        "ourProbability": 0.172,
-        "edgePct": 1.9
+        "bookmakerOdds": 6,
+        "ourProbability": 0.175,
+        "edgePct": 1.7
       },
       "homeForm": [
         "S",
@@ -575,12 +575,12 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "1. FC Union Berlin",
       "probabilities": {
-        "home": 0.685,
-        "draw": 0.166,
+        "home": 0.691,
+        "draw": 0.16,
         "away": 0.149
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.685,
+      "tipExpectedPoints": 1.679,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
@@ -618,9 +618,9 @@
       "homeTeam": "1. FC Köln",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.245,
-        "draw": 0.216,
-        "away": 0.538
+        "home": 0.242,
+        "draw": 0.219,
+        "away": 0.539
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.382,
@@ -629,7 +629,7 @@
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 1.83,
-        "ourProbability": 0.538,
+        "ourProbability": 0.539,
         "edgePct": 2
       },
       "homeForm": [
