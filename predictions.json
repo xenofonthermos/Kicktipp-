@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-05T16:35:02.829Z",
+  "generatedAt": "2026-12-05T17:05:02.373Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,9 +102,9 @@
       "homeTeam": "Eintracht Frankfurt",
       "awayTeam": "SV Werder Bremen",
       "probabilities": {
-        "home": 0.491,
-        "draw": 0.231,
-        "away": 0.278
+        "home": 0.498,
+        "draw": 0.229,
+        "away": 0.274
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.295,
@@ -112,9 +112,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.05,
-        "ourProbability": 0.491,
-        "edgePct": 3
+        "bookmakerOdds": 2,
+        "ourProbability": 0.498,
+        "edgePct": 2.3
       },
       "homeForm": [
         "N",
@@ -189,8 +189,8 @@
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
         "home": 0.216,
-        "draw": 0.2,
-        "away": 0.584
+        "draw": 0.197,
+        "away": 0.587
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.456,
@@ -198,9 +198,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.85,
-        "ourProbability": 0.584,
-        "edgePct": 7.2
+        "bookmakerOdds": 1.83,
+        "ourProbability": 0.587,
+        "edgePct": 6.9
       },
       "homeForm": [
         "N",
