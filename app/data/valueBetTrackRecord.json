@@ -1756,7 +1756,7 @@
       "bookmakerOdds": 2.05,
       "ourProbability": 0.491,
       "edgePct": 3,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83259,
       "status": "pending"
     },
@@ -1798,10 +1798,10 @@
       "market": "1x2",
       "selection": "Auswärtssieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 1.57,
-      "ourProbability": 0.684,
-      "edgePct": 8.1,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "bookmakerOdds": 1.6,
+      "ourProbability": 0.679,
+      "edgePct": 8.7,
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83262,
       "status": "pending"
     },
@@ -1816,7 +1816,7 @@
       "bookmakerOdds": 1.85,
       "ourProbability": 0.584,
       "edgePct": 7.2,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83263,
       "status": "pending"
     },
@@ -1831,7 +1831,7 @@
       "bookmakerOdds": 6,
       "ourProbability": 0.175,
       "edgePct": 1.7,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83264,
       "status": "pending"
     },
@@ -1846,7 +1846,7 @@
       "bookmakerOdds": 7.8,
       "ourProbability": 0.147,
       "edgePct": 2.5,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83265,
       "status": "pending"
     },
@@ -1858,10 +1858,10 @@
       "market": "1x2",
       "selection": "Heimsieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 5.5,
-      "ourProbability": 0.204,
-      "edgePct": 3.2,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "bookmakerOdds": 5.8,
+      "ourProbability": 0.2,
+      "edgePct": 3.6,
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83266,
       "status": "pending"
     },
@@ -1876,7 +1876,7 @@
       "bookmakerOdds": 2.5,
       "ourProbability": 0.409,
       "edgePct": 2.9,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83267,
       "status": "pending"
     },
@@ -1891,7 +1891,7 @@
       "bookmakerOdds": 2.3,
       "ourProbability": 0.447,
       "edgePct": 3.5,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83268,
       "status": "pending"
     },
@@ -1906,7 +1906,7 @@
       "bookmakerOdds": 2.2,
       "ourProbability": 0.557,
       "edgePct": 12.6,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83269,
       "status": "pending"
     },
@@ -1918,10 +1918,10 @@
       "market": "1x2",
       "selection": "Auswärtssieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 1.83,
-      "ourProbability": 0.539,
-      "edgePct": 2,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "bookmakerOdds": 1.8,
+      "ourProbability": 0.543,
+      "edgePct": 1.6,
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83270,
       "status": "pending"
     },
@@ -1936,7 +1936,7 @@
       "bookmakerOdds": 3.5,
       "ourProbability": 0.295,
       "edgePct": 2.4,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83271,
       "status": "pending"
     },
@@ -1951,7 +1951,7 @@
       "bookmakerOdds": 2.15,
       "ourProbability": 0.453,
       "edgePct": 1.2,
-      "recordedAt": "2026-12-05T14:05:02.544Z",
+      "recordedAt": "2026-12-05T14:35:02.907Z",
       "matchId": 83272,
       "status": "pending"
     }
