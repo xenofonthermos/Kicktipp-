@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-05T13:35:02.789Z",
+  "generatedAt": "2026-12-05T14:05:02.544Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "1. FSV Mainz 05",
       "probabilities": {
-        "home": 0.607,
-        "draw": 0.198,
-        "away": 0.196
+        "home": 0.579,
+        "draw": 0.207,
+        "away": 0.214
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.539,
+      "tipExpectedPoints": 1.472,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.7,
-        "ourProbability": 0.607,
-        "edgePct": 4.8
+        "bookmakerOdds": 1.75,
+        "ourProbability": 0.579,
+        "edgePct": 3.7
       },
       "homeForm": [
         "S",
@@ -131,12 +131,25 @@
         "S"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "M. Vandevoordt",
+          "D. Raum",
+          "E. Banzuzi",
+          "N. El Aynaoui",
+          "A. Nusa",
+          "B. Gruda",
+          "C. Lukeba"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "P. Mwene",
+          "Lee Jae-Sung",
+          "S. Becker",
+          "K. Potulski"
+        ]
       }
     },
     {
@@ -174,12 +187,20 @@
         "U"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "E. Fernández",
+          "P. Schick",
+          "F. Medina"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "M. Nicolas",
+          "L. Ullrich",
+          "H. Bolin"
+        ]
       }
     },
     {
@@ -188,19 +209,19 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "TSG Hoffenheim",
       "probabilities": {
-        "home": 0.553,
-        "draw": 0.218,
-        "away": 0.229
+        "home": 0.569,
+        "draw": 0.213,
+        "away": 0.218
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.434,
+      "tipExpectedPoints": 1.472,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 1.8,
-        "ourProbability": 0.553,
-        "edgePct": 2.7
+        "ourProbability": 0.569,
+        "edgePct": 4.3
       },
       "homeForm": [
         "N",
@@ -217,12 +238,20 @@
         "N"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "D. Scherhant",
+          "J. Beste"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "O. Kabak",
+          "W. Burger",
+          "M. Rots",
+          "T. Lemperle"
+        ]
       }
     },
     {
@@ -274,19 +303,19 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.405,
-        "draw": 0.268,
-        "away": 0.326
+        "home": 0.413,
+        "draw": 0.265,
+        "away": 0.322
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.164,
+      "tipExpectedPoints": 1.153,
       "valueBet": {
         "market": "1x2",
-        "selection": "Heimsieg",
+        "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.4,
-        "ourProbability": 0.405,
-        "edgePct": 1
+        "bookmakerOdds": 3,
+        "ourProbability": 0.322,
+        "edgePct": 0.6
       },
       "homeForm": [
         "U",
@@ -303,12 +332,16 @@
         "U"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "R. Khedira"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "N. Capaldo"
+        ]
       }
     },
     {
