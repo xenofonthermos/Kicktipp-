@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-05T15:05:02.639Z",
+  "generatedAt": "2026-12-05T16:35:02.829Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -16,18 +16,18 @@
     },
     {
       "rank": 3,
-      "teamName": "RB Leipzig",
-      "rating": 1812
+      "teamName": "Bayer 04 Leverkusen",
+      "rating": 1802
     },
     {
       "rank": 4,
-      "teamName": "Bayer 04 Leverkusen",
-      "rating": 1797
+      "teamName": "RB Leipzig",
+      "rating": 1788
     },
     {
       "rank": 5,
       "teamName": "SC Freiburg",
-      "rating": 1767
+      "rating": 1763
     },
     {
       "rank": 6,
@@ -42,7 +42,7 @@
     {
       "rank": 8,
       "teamName": "FC Augsburg",
-      "rating": 1697
+      "rating": 1705
     },
     {
       "rank": 9,
@@ -52,32 +52,32 @@
     {
       "rank": 10,
       "teamName": "TSG Hoffenheim",
-      "rating": 1664
+      "rating": 1668
     },
     {
       "rank": 11,
       "teamName": "1. FSV Mainz 05",
-      "rating": 1643
+      "rating": 1667
     },
     {
       "rank": 12,
       "teamName": "Hamburger SV",
-      "rating": 1606
+      "rating": 1617
     },
     {
       "rank": 13,
       "teamName": "1. FC Köln",
-      "rating": 1596
+      "rating": 1588
     },
     {
       "rank": 14,
-      "teamName": "1. FC Union Berlin",
-      "rating": 1583
+      "teamName": "Borussia Mönchengladbach",
+      "rating": 1575
     },
     {
       "rank": 15,
-      "teamName": "Borussia Mönchengladbach",
-      "rating": 1580
+      "teamName": "1. FC Union Berlin",
+      "rating": 1572
     },
     {
       "rank": 16,
@@ -96,253 +96,6 @@
     }
   ],
   "matches": [
-    {
-      "matchDateTime": "2026-12-05T15:30:00",
-      "league": "Bundesliga",
-      "homeTeam": "RB Leipzig",
-      "awayTeam": "1. FSV Mainz 05",
-      "probabilities": {
-        "home": 0.541,
-        "draw": 0.238,
-        "away": 0.221
-      },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.43,
-      "valueBet": {
-        "market": "1x2",
-        "selection": "Heimsieg",
-        "bookmaker": "Tipico",
-        "bookmakerOdds": 1.95,
-        "ourProbability": 0.541,
-        "edgePct": 7
-      },
-      "homeForm": [
-        "S",
-        "S",
-        "S",
-        "S",
-        "U"
-      ],
-      "awayForm": [
-        "N",
-        "N",
-        "N",
-        "N",
-        "S"
-      ],
-      "homeLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "M. Vandevoordt",
-          "D. Raum",
-          "E. Banzuzi",
-          "N. El Aynaoui",
-          "A. Nusa",
-          "B. Gruda"
-        ]
-      },
-      "awayLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "P. Mwene",
-          "S. Becker",
-          "K. Potulski"
-        ]
-      }
-    },
-    {
-      "matchDateTime": "2026-12-05T15:30:00",
-      "league": "Bundesliga",
-      "homeTeam": "Bayer 04 Leverkusen",
-      "awayTeam": "Borussia Mönchengladbach",
-      "probabilities": {
-        "home": 0.55,
-        "draw": 0.21,
-        "away": 0.24
-      },
-      "tip": "2:1",
-      "tipExpectedPoints": 1.42,
-      "valueBet": {
-        "market": "1x2",
-        "selection": "Heimsieg",
-        "bookmaker": "Tipico",
-        "bookmakerOdds": 2.2,
-        "ourProbability": 0.55,
-        "edgePct": 13.3
-      },
-      "homeForm": [
-        "N",
-        "N",
-        "S",
-        "S",
-        "S"
-      ],
-      "awayForm": [
-        "S",
-        "U",
-        "N",
-        "N",
-        "U"
-      ],
-      "homeLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "E. Fernández",
-          "P. Schick",
-          "F. Medina"
-        ]
-      },
-      "awayLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "L. Ullrich"
-        ]
-      }
-    },
-    {
-      "matchDateTime": "2026-12-05T15:30:00",
-      "league": "Bundesliga",
-      "homeTeam": "SC Freiburg",
-      "awayTeam": "TSG Hoffenheim",
-      "probabilities": {
-        "home": 0.643,
-        "draw": 0.203,
-        "away": 0.154
-      },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.633,
-      "valueBet": {
-        "market": "1x2",
-        "selection": "Auswärtssieg",
-        "bookmaker": "Tipico",
-        "bookmakerOdds": 9,
-        "ourProbability": 0.154,
-        "edgePct": 5.2
-      },
-      "homeForm": [
-        "N",
-        "S",
-        "S",
-        "S",
-        "U"
-      ],
-      "awayForm": [
-        "S",
-        "N",
-        "S",
-        "N",
-        "N"
-      ],
-      "homeLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "D. Scherhant",
-          "J. Beste"
-        ]
-      },
-      "awayLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "O. Kabak",
-          "W. Burger",
-          "M. Rots"
-        ]
-      }
-    },
-    {
-      "matchDateTime": "2026-12-05T15:30:00",
-      "league": "Bundesliga",
-      "homeTeam": "FC Augsburg",
-      "awayTeam": "1. FC Köln",
-      "probabilities": {
-        "home": 0.494,
-        "draw": 0.249,
-        "away": 0.257
-      },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.318,
-      "valueBet": {
-        "market": "1x2",
-        "selection": "Heimsieg",
-        "bookmaker": "Tipico",
-        "bookmakerOdds": 2.2,
-        "ourProbability": 0.494,
-        "edgePct": 7.6
-      },
-      "homeForm": [
-        "U",
-        "N",
-        "N",
-        "S",
-        "S"
-      ],
-      "awayForm": [
-        "U",
-        "U",
-        "N",
-        "U",
-        "S"
-      ],
-      "homeLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "C. Matsima",
-          "H. Massengo"
-        ]
-      },
-      "awayLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "T. Krauß",
-          "L. Maina"
-        ]
-      }
-    },
-    {
-      "matchDateTime": "2026-12-05T15:30:00",
-      "league": "Bundesliga",
-      "homeTeam": "1. FC Union Berlin",
-      "awayTeam": "Hamburger SV",
-      "probabilities": {
-        "home": 0.389,
-        "draw": 0.293,
-        "away": 0.319
-      },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.105,
-      "valueBet": {
-        "market": "1x2",
-        "selection": "Auswärtssieg",
-        "bookmaker": "Tipico",
-        "bookmakerOdds": 3.1,
-        "ourProbability": 0.319,
-        "edgePct": 2.1
-      },
-      "homeForm": [
-        "U",
-        "U",
-        "N",
-        "N",
-        "N"
-      ],
-      "awayForm": [
-        "N",
-        "N",
-        "S",
-        "N",
-        "U"
-      ],
-      "homeLineup": {
-        "confirmed": true,
-        "missingRegulars": [
-          "R. Khedira"
-        ]
-      },
-      "awayLineup": {
-        "confirmed": true,
-        "missingRegulars": []
-      }
-    },
     {
       "matchDateTime": "2026-12-05T18:30:00",
       "league": "Bundesliga",
@@ -478,9 +231,9 @@
       "homeTeam": "Hamburger SV",
       "awayTeam": "FC Schalke 04",
       "probabilities": {
-        "home": 0.557,
-        "draw": 0.214,
-        "away": 0.229
+        "home": 0.563,
+        "draw": 0.213,
+        "away": 0.225
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.434,
@@ -489,15 +242,15 @@
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 2.2,
-        "ourProbability": 0.557,
-        "edgePct": 12.6
+        "ourProbability": 0.563,
+        "edgePct": 13.2
       },
       "homeForm": [
         "N",
-        "N",
         "S",
         "N",
-        "U"
+        "U",
+        "S"
       ],
       "awayForm": [
         "U",
@@ -521,19 +274,19 @@
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.647,
-        "draw": 0.179,
-        "away": 0.175
+        "home": 0.642,
+        "draw": 0.18,
+        "away": 0.178
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.615,
+      "tipExpectedPoints": 1.593,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 6,
-        "ourProbability": 0.175,
-        "edgePct": 1.7
+        "ourProbability": 0.178,
+        "edgePct": 2
       },
       "homeForm": [
         "S",
@@ -543,9 +296,9 @@
         "N"
       ],
       "awayForm": [
-        "U",
         "N",
         "N",
+        "S",
         "S",
         "S"
       ],
@@ -564,19 +317,19 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "1. FC Union Berlin",
       "probabilities": {
-        "home": 0.687,
-        "draw": 0.167,
-        "away": 0.147
+        "home": 0.689,
+        "draw": 0.162,
+        "away": 0.149
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.685,
+      "tipExpectedPoints": 1.679,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 7.8,
-        "ourProbability": 0.147,
-        "edgePct": 2.5
+        "bookmakerOdds": 7,
+        "ourProbability": 0.149,
+        "edgePct": 1.4
       },
       "homeForm": [
         "N",
@@ -587,7 +340,7 @@
       ],
       "awayForm": [
         "U",
-        "U",
+        "N",
         "N",
         "N",
         "N"
@@ -607,9 +360,9 @@
       "homeTeam": "1. FC Köln",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.242,
-        "draw": 0.219,
-        "away": 0.539
+        "home": 0.249,
+        "draw": 0.222,
+        "away": 0.529
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.382,
@@ -618,22 +371,22 @@
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 1.83,
-        "ourProbability": 0.539,
-        "edgePct": 2
+        "ourProbability": 0.529,
+        "edgePct": 1
       },
       "homeForm": [
         "U",
-        "U",
         "N",
         "U",
-        "S"
+        "S",
+        "N"
       ],
       "awayForm": [
         "S",
         "S",
         "S",
-        "S",
-        "U"
+        "U",
+        "N"
       ],
       "homeLineup": {
         "confirmed": false,
@@ -693,9 +446,9 @@
       "homeTeam": "Borussia Mönchengladbach",
       "awayTeam": "Eintracht Frankfurt",
       "probabilities": {
-        "home": 0.311,
-        "draw": 0.241,
-        "away": 0.447
+        "home": 0.309,
+        "draw": 0.24,
+        "away": 0.451
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.195,
@@ -704,15 +457,15 @@
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 2.3,
-        "ourProbability": 0.447,
-        "edgePct": 3.5
+        "ourProbability": 0.451,
+        "edgePct": 3.9
       },
       "homeForm": [
-        "S",
         "U",
         "N",
         "N",
-        "U"
+        "U",
+        "N"
       ],
       "awayForm": [
         "N",
@@ -736,32 +489,32 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.335,
-        "draw": 0.257,
-        "away": 0.409
+        "home": 0.347,
+        "draw": 0.264,
+        "away": 0.39
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.143,
+      "tipExpectedPoints": 1.091,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 2.5,
-        "ourProbability": 0.409,
-        "edgePct": 2.9
+        "ourProbability": 0.39,
+        "edgePct": 1.1
       },
       "homeForm": [
         "N",
         "N",
         "N",
-        "N",
+        "S",
         "S"
       ],
       "awayForm": [
-        "N",
         "S",
         "S",
         "S",
+        "U",
         "U"
       ],
       "homeLineup": {
@@ -779,9 +532,9 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.204,
-        "draw": 0.195,
-        "away": 0.601
+        "home": 0.206,
+        "draw": 0.196,
+        "away": 0.599
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.489,
@@ -790,15 +543,15 @@
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 5.5,
-        "ourProbability": 0.204,
-        "edgePct": 3.2
+        "ourProbability": 0.206,
+        "edgePct": 3.3
       },
       "homeForm": [
-        "S",
         "N",
         "S",
         "N",
-        "N"
+        "N",
+        "U"
       ],
       "awayForm": [
         "U",
@@ -822,9 +575,9 @@
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "Bayer 04 Leverkusen",
       "probabilities": {
-        "home": 0.295,
-        "draw": 0.248,
-        "away": 0.457
+        "home": 0.293,
+        "draw": 0.247,
+        "away": 0.46
       },
       "tip": "0:1",
       "tipExpectedPoints": 1.254,
@@ -833,8 +586,8 @@
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 3.5,
-        "ourProbability": 0.295,
-        "edgePct": 2.4
+        "ourProbability": 0.293,
+        "edgePct": 2.2
       },
       "homeForm": [
         "S",
@@ -845,7 +598,7 @@
       ],
       "awayForm": [
         "N",
-        "N",
+        "S",
         "S",
         "S",
         "S"
@@ -901,9 +654,9 @@
       "homeTeam": "Viktoria Köln",
       "awayTeam": "Fortuna Düsseldorf",
       "probabilities": {
-        "home": 0.784,
-        "draw": 0.134,
-        "away": 0.082
+        "home": 0.787,
+        "draw": 0.133,
+        "away": 0.08
       },
       "tip": "2:0",
       "tipExpectedPoints": 1.933,
@@ -933,40 +686,40 @@
     }
   ],
   "valueBetTrackRecord": {
-    "resolvedBets": 100,
-    "wins": 35,
-    "losses": 65,
-    "profitUnits": -9.94,
-    "roiPercent": -9.9
+    "resolvedBets": 105,
+    "wins": 37,
+    "losses": 68,
+    "profitUnits": -9.99,
+    "roiPercent": -9.5
   },
   "tipTrackRecord": {
-    "resolvedTips": 115,
-    "points": 156,
-    "avgPoints": 1.36,
+    "resolvedTips": 120,
+    "points": 160,
+    "avgPoints": 1.33,
     "distribution": {
-      "0": 53,
-      "2": 37,
+      "0": 56,
+      "2": 39,
       "3": 18,
       "4": 7
     },
     "baselines": {
       "immer21": {
         "label": "Immer 2:1",
-        "points": 148,
-        "games": 115,
-        "avgPoints": 1.29
+        "points": 152,
+        "games": 120,
+        "avgPoints": 1.27
       },
       "favorit": {
         "label": "Favorit 2:1 / 1:2",
-        "points": 173,
-        "games": 115,
-        "avgPoints": 1.5
+        "points": 177,
+        "games": 120,
+        "avgPoints": 1.48
       },
       "basis": {
         "label": "Modell ohne Lernen",
-        "points": 156,
-        "games": 115,
-        "avgPoints": 1.36
+        "points": 160,
+        "games": 120,
+        "avgPoints": 1.33
       }
     }
   },
@@ -976,10 +729,10 @@
       "drawFactor": 1,
       "marketBlendWeight": 0.5
     },
-    "sample": 115,
+    "sample": 120,
     "updatedAt": null,
     "changes": 0,
-    "activeAvg": 1.357,
-    "defaultAvg": 1.357
+    "activeAvg": 1.333,
+    "defaultAvg": 1.333
   }
 }

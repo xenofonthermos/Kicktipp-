@@ -4,25 +4,20 @@ Erstellt am 2026-12-05. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | RB Leipzig – 1. FSV Mainz 05 | 1:0 | 54% / 24% / 22% |
-| Bundesliga | Bayer 04 Leverkusen – Borussia Mönchengladbach | 2:1 | 55% / 21% / 24% |
-| Bundesliga | SC Freiburg – TSG Hoffenheim | 1:0 | 64% / 20% / 15% |
-| Bundesliga | FC Augsburg – 1. FC Köln | 1:0 | 49% / 25% / 26% |
-| Bundesliga | 1. FC Union Berlin – Hamburger SV | 1:0 | 39% / 29% / 32% |
 | Bundesliga | Eintracht Frankfurt – SV Werder Bremen | 2:1 | 49% / 23% / 28% |
 | Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 14% / 18% / 68% |
 | Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 22% / 20% / 58% |
 | Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 23% |
-| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 65% / 18% / 18% |
-| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 17% / 15% |
-| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 24% / 22% / 54% |
+| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 64% / 18% / 18% |
+| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 16% / 15% |
+| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 53% |
 | Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 45% / 24% / 31% |
 | Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 31% / 24% / 45% |
-| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 34% / 26% / 41% |
-| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 20% / 20% / 60% |
-| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 30% / 25% / 46% |
+| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 35% / 26% / 39% |
+| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 20% / 60% |
+| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 29% / 25% / 46% |
 | 3. Liga | Fortuna Düsseldorf – SV Wehen Wiesbaden | 1:2 | 21% / 20% / 59% |
-| 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 78% / 13% / 8% |
+| 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 79% / 13% / 8% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
 
@@ -30,31 +25,31 @@ Erstellt am 2026-12-05. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | --- | --- | --- |
 | 1 | FC Bayern München | 1879 |
 | 2 | Borussia Dortmund | 1837 |
-| 3 | RB Leipzig | 1812 |
-| 4 | Bayer 04 Leverkusen | 1797 |
-| 5 | SC Freiburg | 1767 |
+| 3 | Bayer 04 Leverkusen | 1802 |
+| 4 | RB Leipzig | 1788 |
+| 5 | SC Freiburg | 1763 |
 | 6 | VfB Stuttgart | 1751 |
 | 7 | Eintracht Frankfurt | 1737 |
-| 8 | FC Augsburg | 1697 |
+| 8 | FC Augsburg | 1705 |
 | 9 | SV Werder Bremen | 1681 |
-| 10 | TSG Hoffenheim | 1664 |
-| 11 | 1. FSV Mainz 05 | 1643 |
-| 12 | Hamburger SV | 1606 |
-| 13 | 1. FC Köln | 1596 |
-| 14 | 1. FC Union Berlin | 1583 |
-| 15 | Borussia Mönchengladbach | 1580 |
+| 10 | TSG Hoffenheim | 1668 |
+| 11 | 1. FSV Mainz 05 | 1667 |
+| 12 | Hamburger SV | 1617 |
+| 13 | 1. FC Köln | 1588 |
+| 14 | Borussia Mönchengladbach | 1575 |
+| 15 | 1. FC Union Berlin | 1572 |
 | 16 | SC Paderborn 07 | 1465 |
 | 17 | SV 07 Elversberg | 1451 |
 | 18 | FC Schalke 04 | 1409 |
 
 ## Kicktipp-Bilanz (bisher ausgewertete Tipps)
 
-156 Punkte aus 115 Spielen (Ø 1.36 je Spiel). Vergleich: Immer 2:1 Ø 1.29, Favorit 2:1 / 1:2 Ø 1.5, Modell ohne Lernen Ø 1.36.
+160 Punkte aus 120 Spielen (Ø 1.33 je Spiel). Vergleich: Immer 2:1 Ø 1.27, Favorit 2:1 / 1:2 Ø 1.48, Modell ohne Lernen Ø 1.33.
 
 ## Lernschleife
 
-Aktive Parameter: Torerwartung ×1, Remis-Gewicht ×1, Markt-Gewicht 0.5. Rückblickend auf 115 Spiele: Ø 1.36 Punkte (Ausgangsmodell Ø 1.36). Bisher 0 Anpassung(en).
+Aktive Parameter: Torerwartung ×1, Remis-Gewicht ×1, Markt-Gewicht 0.5. Rückblickend auf 120 Spiele: Ø 1.33 Punkte (Ausgangsmodell Ø 1.33). Bisher 0 Anpassung(en).
 
 ## Tipico-Erfolgsbilanz (bisher entschiedene Wett-Tipps)
 
-35 von 100 richtig, Bilanz -9.94 Einheiten (-9.9% ROI bei 1 Einheit Einsatz je Tipp). Reine Information, keine Wettempfehlung — siehe RISKS.md.
+37 von 105 richtig, Bilanz -9.99 Einheiten (-9.5% ROI bei 1 Einheit Einsatz je Tipp). Reine Information, keine Wettempfehlung — siehe RISKS.md.
