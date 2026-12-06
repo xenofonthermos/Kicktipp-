@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-06T15:35:02.673Z",
+  "generatedAt": "2026-12-06T16:05:02.616Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "FC Schalke 04",
       "awayTeam": "Borussia Dortmund",
       "probabilities": {
-        "home": 0.078,
-        "draw": 0.142,
-        "away": 0.78
+        "home": 0.06,
+        "draw": 0.146,
+        "away": 0.794
       },
       "tip": "0:2",
-      "tipExpectedPoints": 1.872,
+      "tipExpectedPoints": 1.961,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 16,
-        "ourProbability": 0.078,
-        "edgePct": 2.1
+        "bookmakerOdds": 35,
+        "ourProbability": 0.06,
+        "edgePct": 3.4
       },
       "homeForm": [
         "U",
@@ -139,7 +139,6 @@
       "awayLineup": {
         "confirmed": true,
         "missingRegulars": [
-          "J. Ryerson",
           "D. Svensson"
         ]
       }
@@ -150,9 +149,9 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.229,
-        "draw": 0.206,
-        "away": 0.565
+        "home": 0.233,
+        "draw": 0.208,
+        "away": 0.559
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.42,
@@ -160,9 +159,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2,
-        "ourProbability": 0.565,
-        "edgePct": 9.1
+        "bookmakerOdds": 2.05,
+        "ourProbability": 0.559,
+        "edgePct": 9.7
       },
       "homeForm": [
         "N",
