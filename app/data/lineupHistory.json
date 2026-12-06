@@ -107,7 +107,8 @@
     1340530875,
     1340531726,
     1340534279,
-    1340533428
+    1340533428,
+    1340535130
   ],
   "teams": {
     "FC Bayern München": {
@@ -371,26 +372,26 @@
       }
     },
     "Borussia Dortmund": {
-      "matchesSeen": 11,
+      "matchesSeen": 12,
       "players": {
-        "G. Kobel": 11,
-        "Kouakou Joane Gadou": 10,
-        "W. Anton": 10,
+        "G. Kobel": 12,
+        "Kouakou Joane Gadou": 11,
+        "W. Anton": 11,
         "J. Ryerson": 7,
         "D. Svensson": 11,
-        "F. Nmecha": 10,
-        "J. Bellingham": 9,
-        "M. Beier": 8,
+        "F. Nmecha": 11,
+        "J. Bellingham": 10,
+        "M. Beier": 9,
         "G. Konstantelias": 1,
-        "S. Guirassy": 9,
+        "S. Guirassy": 10,
         "K. Karetsas": 5,
         "F. Mané": 1,
-        "N. Schlotterbeck": 9,
-        "J. Veerman": 6,
+        "N. Schlotterbeck": 10,
+        "J. Veerman": 7,
         "E. Nwaneri": 4,
-        "Fábio Silva": 4,
+        "Fábio Silva": 5,
         "M. Sabitzer": 2,
-        "R. Bensebaïni": 2,
+        "R. Bensebaïni": 3,
         "C. Chukwuemeka": 2
       }
     },
@@ -618,22 +619,22 @@
       }
     },
     "FC Schalke 04": {
-      "matchesSeen": 11,
+      "matchesSeen": 12,
       "players": {
-        "L. Karius": 10,
-        "H. Kuruçay": 10,
-        "N. Katić": 10,
+        "L. Karius": 11,
+        "H. Kuruçay": 11,
+        "N. Katić": 11,
         "T. Becker": 6,
-        "R. Gosens": 7,
+        "R. Gosens": 8,
         "S. Tanaka": 8,
-        "S. El-Faouzi": 9,
+        "S. El-Faouzi": 10,
         "J. Dina Ebimbe": 5,
-        "A. Aouchiche": 9,
-        "K. Karaman": 8,
+        "A. Aouchiche": 10,
+        "K. Karaman": 9,
         "E. Džeko": 3,
         "J. Adamu": 6,
-        "D. Ljubičić": 5,
-        "M. Sylla": 2,
+        "D. Ljubičić": 6,
+        "M. Sylla": 3,
         "Loris Karius": 1,
         "Hasan Kuruçay": 1,
         "Nikola Katić": 1,
@@ -648,8 +649,8 @@
         "M. Wöber": 1,
         "A. Gantenbein": 2,
         "Hwang Hee-Chan": 4,
-        "M. Ayhan": 2,
-        "Vitalie  Becker": 3
+        "M. Ayhan": 3,
+        "Vitalie  Becker": 4
       }
     },
     "Hansa Rostock": {

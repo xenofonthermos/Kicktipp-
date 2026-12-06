@@ -4,14 +4,14 @@ Erstellt am 2026-12-06. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 13% / 18% / 68% |
-| Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 22% / 20% / 57% |
+| Bundesliga | FC Schalke 04 – Borussia Dortmund | 0:2 | 8% / 14% / 78% |
+| Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 23% / 21% / 56% |
 | Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 23% |
 | Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 64% / 18% / 18% |
 | Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 16% / 15% |
 | Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 53% |
 | Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 45% / 24% / 31% |
-| Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 31% / 24% / 46% |
+| Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 30% / 24% / 46% |
 | Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 35% / 27% / 38% |
 | Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 20% / 59% |
 | Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 29% / 25% / 47% |
