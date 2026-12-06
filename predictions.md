@@ -1,22 +1,20 @@
 # Bundesliga-Prognose – Spieltag 12–13
 
-Erstellt am 2026-12-05. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-06. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | Eintracht Frankfurt – SV Werder Bremen | 2:1 | 50% / 23% / 27% |
-| Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 14% / 18% / 68% |
-| Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 22% / 20% / 59% |
+| Bundesliga | FC Schalke 04 – Borussia Dortmund | 1:2 | 13% / 18% / 69% |
+| Bundesliga | SV 07 Elversberg – VfB Stuttgart | 1:2 | 21% / 20% / 59% |
 | Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 23% |
 | Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 64% / 18% / 18% |
 | Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 69% / 16% / 15% |
 | Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 53% |
 | Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 45% / 24% / 31% |
-| Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 31% / 24% / 45% |
+| Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 31% / 24% / 46% |
 | Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 35% / 26% / 39% |
 | Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 20% / 60% |
-| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 29% / 25% / 46% |
-| 3. Liga | Fortuna Düsseldorf – SV Wehen Wiesbaden | 1:2 | 21% / 20% / 59% |
+| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 29% / 25% / 47% |
 | 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 79% / 13% / 8% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
@@ -29,9 +27,9 @@ Erstellt am 2026-12-05. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | 4 | RB Leipzig | 1788 |
 | 5 | SC Freiburg | 1763 |
 | 6 | VfB Stuttgart | 1751 |
-| 7 | Eintracht Frankfurt | 1737 |
+| 7 | Eintracht Frankfurt | 1744 |
 | 8 | FC Augsburg | 1705 |
-| 9 | SV Werder Bremen | 1681 |
+| 9 | SV Werder Bremen | 1675 |
 | 10 | TSG Hoffenheim | 1668 |
 | 11 | 1. FSV Mainz 05 | 1667 |
 | 12 | Hamburger SV | 1617 |
@@ -44,12 +42,12 @@ Erstellt am 2026-12-05. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 ## Kicktipp-Bilanz (bisher ausgewertete Tipps)
 
-160 Punkte aus 120 Spielen (Ø 1.33 je Spiel). Vergleich: Immer 2:1 Ø 1.27, Favorit 2:1 / 1:2 Ø 1.48, Modell ohne Lernen Ø 1.33.
+164 Punkte aus 122 Spielen (Ø 1.34 je Spiel). Vergleich: Immer 2:1 Ø 1.28, Favorit 2:1 / 1:2 Ø 1.48, Modell ohne Lernen Ø 1.34.
 
 ## Lernschleife
 
-Aktive Parameter: Torerwartung ×1, Remis-Gewicht ×1, Markt-Gewicht 0.5. Rückblickend auf 120 Spiele: Ø 1.33 Punkte (Ausgangsmodell Ø 1.33). Bisher 0 Anpassung(en).
+Aktive Parameter: Torerwartung ×1, Remis-Gewicht ×1, Markt-Gewicht 0.5. Rückblickend auf 122 Spiele: Ø 1.34 Punkte (Ausgangsmodell Ø 1.34). Bisher 0 Anpassung(en).
 
 ## Tipico-Erfolgsbilanz (bisher entschiedene Wett-Tipps)
 
-37 von 105 richtig, Bilanz -9.99 Einheiten (-9.5% ROI bei 1 Einheit Einsatz je Tipp). Reine Information, keine Wettempfehlung — siehe RISKS.md.
+38 von 106 richtig, Bilanz -8.99 Einheiten (-8.5% ROI bei 1 Einheit Einsatz je Tipp). Reine Information, keine Wettempfehlung — siehe RISKS.md.
