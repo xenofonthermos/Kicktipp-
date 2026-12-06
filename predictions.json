@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-06T04:05:49.384Z",
+  "generatedAt": "2026-12-06T13:35:02.393Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "FC Schalke 04",
       "awayTeam": "Borussia Dortmund",
       "probabilities": {
-        "home": 0.134,
-        "draw": 0.178,
-        "away": 0.689
+        "home": 0.144,
+        "draw": 0.186,
+        "away": 0.67
       },
-      "tip": "1:2",
-      "tipExpectedPoints": 1.685,
+      "tip": "0:1",
+      "tipExpectedPoints": 1.659,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.55,
-        "ourProbability": 0.689,
-        "edgePct": 7.7
+        "bookmakerOdds": 1.65,
+        "ourProbability": 0.67,
+        "edgePct": 9.5
       },
       "homeForm": [
         "U",
@@ -145,19 +145,19 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.213,
-        "draw": 0.2,
-        "away": 0.587
+        "home": 0.229,
+        "draw": 0.203,
+        "away": 0.569
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.456,
+      "tipExpectedPoints": 1.44,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.83,
-        "ourProbability": 0.587,
-        "edgePct": 6.9
+        "bookmakerOdds": 1.97,
+        "ourProbability": 0.569,
+        "edgePct": 8.7
       },
       "homeForm": [
         "N",
@@ -446,19 +446,19 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.347,
-        "draw": 0.264,
-        "away": 0.39
+        "home": 0.35,
+        "draw": 0.268,
+        "away": 0.382
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.091,
+      "tipExpectedPoints": 1.099,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.5,
-        "ourProbability": 0.39,
-        "edgePct": 1.1
+        "bookmakerOdds": 2.6,
+        "ourProbability": 0.382,
+        "edgePct": 1.8
       },
       "homeForm": [
         "N",
@@ -489,9 +489,9 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.206,
-        "draw": 0.196,
-        "away": 0.599
+        "home": 0.209,
+        "draw": 0.199,
+        "away": 0.592
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.489,
@@ -499,9 +499,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 5.5,
-        "ourProbability": 0.206,
-        "edgePct": 3.3
+        "bookmakerOdds": 5.3,
+        "ourProbability": 0.209,
+        "edgePct": 3
       },
       "homeForm": [
         "N",
