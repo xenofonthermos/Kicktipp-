@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-07T08:24:54.845Z",
+  "generatedAt": "2026-12-07T22:57:06.800Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -189,8 +189,8 @@
       "awayTeam": "1. FC Union Berlin",
       "probabilities": {
         "home": 0.669,
-        "draw": 0.169,
-        "away": 0.161
+        "draw": 0.172,
+        "away": 0.159
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.64,
@@ -198,9 +198,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 6.8,
-        "ourProbability": 0.161,
-        "edgePct": 2.2
+        "bookmakerOdds": 7,
+        "ourProbability": 0.159,
+        "edgePct": 2.4
       },
       "homeForm": [
         "S",
@@ -274,19 +274,19 @@
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "SV 07 Elversberg",
       "probabilities": {
-        "home": 0.429,
-        "draw": 0.248,
-        "away": 0.323
+        "home": 0.42,
+        "draw": 0.255,
+        "away": 0.325
       },
-      "tip": "2:1",
-      "tipExpectedPoints": 1.142,
+      "tip": "1:0",
+      "tipExpectedPoints": 1.143,
       "valueBet": {
         "market": "1x2",
-        "selection": "Remis",
+        "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 3.9,
-        "ourProbability": 0.248,
-        "edgePct": 0.5
+        "bookmakerOdds": 2.3,
+        "ourProbability": 0.42,
+        "edgePct": 0.8
       },
       "homeForm": [
         "U",
@@ -360,19 +360,19 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.357,
-        "draw": 0.267,
-        "away": 0.375
+        "home": 0.366,
+        "draw": 0.268,
+        "away": 0.367
       },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.04,
+      "tip": "0:1",
+      "tipExpectedPoints": 1.036,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.7,
-        "ourProbability": 0.375,
-        "edgePct": 2.5
+        "bookmakerOdds": 2.85,
+        "ourProbability": 0.367,
+        "edgePct": 3.3
       },
       "homeForm": [
         "N",
@@ -404,8 +404,8 @@
       "awayTeam": "FC Bayern München",
       "probabilities": {
         "home": 0.209,
-        "draw": 0.194,
-        "away": 0.598
+        "draw": 0.199,
+        "away": 0.592
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.489,

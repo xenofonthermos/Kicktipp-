@@ -8,10 +8,10 @@ Erstellt am 2026-12-07. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 63% / 19% / 18% |
 | Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 67% / 17% / 16% |
 | Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 53% |
-| Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 43% / 25% / 32% |
+| Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 1:0 | 42% / 26% / 33% |
 | Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 30% / 24% / 46% |
-| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 1:0 | 36% / 27% / 38% |
-| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 19% / 60% |
+| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 37% / 27% / 37% |
+| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 20% / 59% |
 | Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 1:2 | 28% / 24% / 48% |
 | 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 79% / 13% / 8% |
 
