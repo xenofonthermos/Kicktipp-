@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-06T23:24:47.904Z",
+  "generatedAt": "2026-12-07T08:24:54.845Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -446,19 +446,19 @@
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "Bayer 04 Leverkusen",
       "probabilities": {
-        "home": 0.276,
-        "draw": 0.239,
-        "away": 0.485
+        "home": 0.283,
+        "draw": 0.237,
+        "away": 0.481
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.301,
+      "tipExpectedPoints": 1.295,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 3.9,
-        "ourProbability": 0.276,
-        "edgePct": 3.3
+        "bookmakerOdds": 3.7,
+        "ourProbability": 0.283,
+        "edgePct": 2.6
       },
       "homeForm": [
         "S",
