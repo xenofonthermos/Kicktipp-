@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-08T08:15:50.619Z",
+  "generatedAt": "2026-12-08T20:31:18.181Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -145,9 +145,9 @@
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.631,
-        "draw": 0.185,
-        "away": 0.184
+        "home": 0.624,
+        "draw": 0.188,
+        "away": 0.187
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.567,
@@ -155,9 +155,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 5.5,
-        "ourProbability": 0.184,
-        "edgePct": 1.2
+        "bookmakerOdds": 5.3,
+        "ourProbability": 0.187,
+        "edgePct": 0.9
       },
       "homeForm": [
         "U",
