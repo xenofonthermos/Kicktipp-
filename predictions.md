@@ -1,19 +1,29 @@
-# Bundesliga-Prognose – Spieltag 12–13
+# Bundesliga-Prognose – Spieltag 13–14
 
 Erstellt am 2026-12-09. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 23% |
+| Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 56% / 21% / 22% |
 | Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 62% / 19% / 19% |
 | Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 67% / 17% / 16% |
 | Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 53% |
 | Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 1:0 | 42% / 26% / 33% |
 | Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 30% / 24% / 46% |
-| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 37% / 27% / 37% |
-| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 23% / 21% / 57% |
+| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 1:0 | 37% / 27% / 36% |
+| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 23% / 20% / 57% |
 | Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 1:2 | 28% / 24% / 48% |
+| Bundesliga | FC Bayern München – SV Werder Bremen | 2:0 | 73% / 14% / 13% |
+| Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 58% / 20% / 22% |
+| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 63% / 19% / 18% |
+| Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 54% / 22% / 24% |
+| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 39% / 24% / 36% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 40% / 26% / 34% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 48% / 24% / 28% |
+| Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 0:1 | 30% / 25% / 45% |
+| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 1:2 | 34% / 24% / 42% |
 | 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 79% / 13% / 8% |
+| 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 14% / 16% / 71% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
 
