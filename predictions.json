@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 12,
   "nextMatchday": 13,
-  "generatedAt": "2026-12-08T20:31:18.181Z",
+  "generatedAt": "2026-12-09T05:52:47.325Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -403,19 +403,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.209,
-        "draw": 0.199,
-        "away": 0.592
+        "home": 0.225,
+        "draw": 0.207,
+        "away": 0.568
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.489,
+      "tipExpectedPoints": 1.456,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 5.3,
-        "ourProbability": 0.209,
-        "edgePct": 3
+        "bookmakerOdds": 4.5,
+        "ourProbability": 0.225,
+        "edgePct": 1.5
       },
       "homeForm": [
         "N",

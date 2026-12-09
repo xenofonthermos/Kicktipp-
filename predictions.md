@@ -1,6 +1,6 @@
 # Bundesliga-Prognose – Spieltag 12–13
 
-Erstellt am 2026-12-08. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-09. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ Erstellt am 2026-12-08. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 1:0 | 42% / 26% / 33% |
 | Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 30% / 24% / 46% |
 | Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 37% / 27% / 37% |
-| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 21% / 20% / 59% |
+| Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 23% / 21% / 57% |
 | Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 1:2 | 28% / 24% / 48% |
 | 3. Liga | Viktoria Köln – Fortuna Düsseldorf | 2:0 | 79% / 13% / 8% |
 
