@@ -3793,7 +3793,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83264,
       "status": "pending"
     },
@@ -3804,9 +3804,9 @@
       "kickoffUtc": "2026-12-12T14:30:00.000Z",
       "tip": "2:1",
       "probabilities": {
-        "home": 0.656,
-        "draw": 0.18,
-        "away": 0.164
+        "home": 0.664,
+        "draw": 0.176,
+        "away": 0.159
       },
       "baselines": {
         "immer21": "2:1",
@@ -3819,16 +3819,16 @@
         "away": 0.183
       },
       "marketProbabilities": {
-        "home": 0.676,
-        "draw": 0.179,
-        "away": 0.146
+        "home": 0.692,
+        "draw": 0.172,
+        "away": 0.135
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83265,
       "status": "pending"
     },
@@ -3863,7 +3863,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83266,
       "status": "pending"
     },
@@ -3898,7 +3898,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83267,
       "status": "pending"
     },
@@ -3933,7 +3933,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83268,
       "status": "pending"
     },
@@ -3944,9 +3944,9 @@
       "kickoffUtc": "2026-12-11T19:30:00.000Z",
       "tip": "2:1",
       "probabilities": {
-        "home": 0.574,
-        "draw": 0.216,
-        "away": 0.211
+        "home": 0.568,
+        "draw": 0.212,
+        "away": 0.219
       },
       "baselines": {
         "immer21": "2:1",
@@ -3959,16 +3959,16 @@
         "away": 0.143
       },
       "marketProbabilities": {
-        "home": 0.451,
-        "draw": 0.271,
-        "away": 0.279
+        "home": 0.441,
+        "draw": 0.263,
+        "away": 0.296
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83269,
       "status": "pending"
     },
@@ -4003,7 +4003,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83270,
       "status": "pending"
     },
@@ -4038,7 +4038,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83271,
       "status": "pending"
     },
@@ -4073,7 +4073,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83272,
       "status": "pending"
     },
@@ -4108,7 +4108,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83273,
       "status": "pending"
     },
@@ -4143,7 +4143,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83274,
       "status": "pending"
     },
@@ -4178,7 +4178,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83275,
       "status": "pending"
     },
@@ -4213,7 +4213,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83276,
       "status": "pending"
     },
@@ -4248,7 +4248,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83277,
       "status": "pending"
     },
@@ -4283,7 +4283,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83278,
       "status": "pending"
     },
@@ -4318,7 +4318,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83279,
       "status": "pending"
     },
@@ -4353,7 +4353,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83280,
       "status": "pending"
     },
@@ -4388,7 +4388,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 83281,
       "status": "pending"
     },
@@ -4955,7 +4955,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-11T17:35:02.850Z",
+      "recordedAt": "2026-12-11T18:35:03.472Z",
       "matchId": 84916,
       "status": "pending"
     }

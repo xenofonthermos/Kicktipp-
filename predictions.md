@@ -4,7 +4,7 @@ Erstellt am 2026-12-11. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 57% / 22% / 21% |
+| Bundesliga | Hamburger SV – FC Schalke 04 | 2:1 | 57% / 21% / 22% |
 | Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 62% / 19% / 19% |
 | Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 66% / 18% / 16% |
 | Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 25% / 22% / 53% |

@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-11T17:35:02.850Z",
+  "generatedAt": "2026-12-11T18:35:03.472Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "Hamburger SV",
       "awayTeam": "FC Schalke 04",
       "probabilities": {
-        "home": 0.574,
-        "draw": 0.216,
-        "away": 0.211
+        "home": 0.568,
+        "draw": 0.212,
+        "away": 0.219
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.487,
+      "tipExpectedPoints": 1.472,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.1,
-        "ourProbability": 0.574,
-        "edgePct": 12.3
+        "bookmakerOdds": 2.15,
+        "ourProbability": 0.568,
+        "edgePct": 12.8
       },
       "homeForm": [
         "N",
@@ -188,19 +188,19 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "1. FC Union Berlin",
       "probabilities": {
-        "home": 0.656,
-        "draw": 0.18,
-        "away": 0.164
+        "home": 0.664,
+        "draw": 0.176,
+        "away": 0.159
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.637,
+      "tipExpectedPoints": 1.64,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 6.5,
-        "ourProbability": 0.164,
-        "edgePct": 1.9
+        "bookmakerOdds": 7,
+        "ourProbability": 0.159,
+        "edgePct": 2.4
       },
       "homeForm": [
         "S",
