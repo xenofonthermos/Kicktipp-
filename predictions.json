@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-12T16:35:02.471Z",
+  "generatedAt": "2026-12-12T17:05:02.716Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "Borussia Mönchengladbach",
       "awayTeam": "Eintracht Frankfurt",
       "probabilities": {
-        "home": 0.298,
-        "draw": 0.233,
-        "away": 0.47
+        "home": 0.295,
+        "draw": 0.235,
+        "away": 0.469
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.242,
+      "tipExpectedPoints": 1.247,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 2.15,
-        "ourProbability": 0.47,
-        "edgePct": 2.8
+        "ourProbability": 0.469,
+        "edgePct": 2.9
       },
       "homeForm": [
         "U",
@@ -232,11 +232,11 @@
       "awayTeam": "Bayer 04 Leverkusen",
       "probabilities": {
         "home": 0.283,
-        "draw": 0.237,
-        "away": 0.481
+        "draw": 0.24,
+        "away": 0.478
       },
-      "tip": "1:2",
-      "tipExpectedPoints": 1.295,
+      "tip": "0:1",
+      "tipExpectedPoints": 1.254,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
@@ -317,9 +317,9 @@
       "homeTeam": "Bayer 04 Leverkusen",
       "awayTeam": "Eintracht Frankfurt",
       "probabilities": {
-        "home": 0.579,
-        "draw": 0.201,
-        "away": 0.22
+        "home": 0.578,
+        "draw": 0.199,
+        "away": 0.224
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.456,
@@ -327,9 +327,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 5.2,
-        "ourProbability": 0.22,
-        "edgePct": 3.7
+        "bookmakerOdds": 5,
+        "ourProbability": 0.224,
+        "edgePct": 3.4
       },
       "homeForm": [
         "N",
@@ -361,8 +361,8 @@
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
         "home": 0.645,
-        "draw": 0.185,
-        "away": 0.169
+        "draw": 0.188,
+        "away": 0.167
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.615,
@@ -446,8 +446,8 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.422,
-        "draw": 0.254,
+        "home": 0.425,
+        "draw": 0.251,
         "away": 0.323
       },
       "tip": "1:0",
