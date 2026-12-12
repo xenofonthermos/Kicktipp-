@@ -4,10 +4,10 @@ Erstellt am 2026-12-12. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 61% / 19% / 20% |
-| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 63% / 19% / 18% |
-| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 24% / 22% / 54% |
-| Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 2:1 | 40% / 25% / 35% |
+| Bundesliga | Borussia Dortmund – FC Augsburg | 2:1 | 61% / 19% / 19% |
+| Bundesliga | VfB Stuttgart – 1. FC Union Berlin | 2:1 | 60% / 20% / 20% |
+| Bundesliga | 1. FC Köln – RB Leipzig | 1:2 | 24% / 22% / 55% |
+| Bundesliga | SC Paderborn 07 – SV 07 Elversberg | 1:0 | 39% / 26% / 36% |
 | Bundesliga | Borussia Mönchengladbach – Eintracht Frankfurt | 1:2 | 30% / 23% / 47% |
 | Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 36% / 26% / 38% |
 | Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 24% / 22% / 54% |
@@ -20,7 +20,7 @@ Erstellt am 2026-12-12. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 42% / 25% / 33% |
 | Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 48% / 24% / 28% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 0:1 | 30% / 25% / 45% |
-| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 2:1 | 37% / 24% / 39% |
+| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 0:1 | 37% / 25% / 39% |
 | 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 13% / 16% / 71% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
