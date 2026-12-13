@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-13T15:35:02.972Z",
+  "generatedAt": "2026-12-13T16:05:02.481Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.225,
-        "draw": 0.25,
-        "away": 0.525
+        "home": 0.189,
+        "draw": 0.236,
+        "away": 0.575
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.43,
+      "tipExpectedPoints": 1.537,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 7.5,
-        "ourProbability": 0.225,
-        "edgePct": 10.2
+        "bookmakerOdds": 18,
+        "ourProbability": 0.189,
+        "edgePct": 13.8
       },
       "homeForm": [
         "N",
@@ -152,9 +152,9 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.255,
-        "draw": 0.22,
-        "away": 0.525
+        "home": 0.265,
+        "draw": 0.225,
+        "away": 0.509
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.34,
@@ -163,8 +163,8 @@
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 1.9,
-        "ourProbability": 0.525,
-        "edgePct": 2.7
+        "ourProbability": 0.509,
+        "edgePct": 1.1
       },
       "homeForm": [
         "N",
@@ -181,12 +181,19 @@
         "S"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "O. Kabak",
+          "W. Burger"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "M. Olise",
+          "H. Kane",
+          "J. Kimmich"
+        ]
       }
     },
     {
@@ -324,9 +331,9 @@
       "homeTeam": "FC Augsburg",
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
-        "home": 0.645,
-        "draw": 0.188,
-        "away": 0.167
+        "home": 0.65,
+        "draw": 0.18,
+        "away": 0.169
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.615,
@@ -334,9 +341,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.7,
-        "ourProbability": 0.645,
-        "edgePct": 8.7
+        "bookmakerOdds": 1.67,
+        "ourProbability": 0.65,
+        "edgePct": 8.2
       },
       "homeForm": [
         "N",
