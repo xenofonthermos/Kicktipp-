@@ -4,9 +4,9 @@ Erstellt am 2026-12-13. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | TSG Hoffenheim – FC Bayern München | 0:1 | 25% / 26% / 49% |
-| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 1:2 | 28% / 24% / 49% |
-| Bundesliga | FC Bayern München – SV Werder Bremen | 2:1 | 71% / 15% / 14% |
+| Bundesliga | TSG Hoffenheim – FC Bayern München | 2:1 | 47% / 22% / 31% |
+| Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 28% / 24% / 48% |
+| Bundesliga | FC Bayern München – SV Werder Bremen | 2:1 | 70% / 16% / 14% |
 | Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 57% / 20% / 22% |
 | Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 65% / 18% / 17% |
 | Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 51% / 23% / 26% |
@@ -14,7 +14,7 @@ Erstellt am 2026-12-13. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 39% / 25% / 36% |
 | Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 49% / 24% / 28% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 29% / 24% / 46% |
-| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 0:1 | 37% / 25% / 39% |
+| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 2:1 | 38% / 24% / 38% |
 | 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 13% / 16% / 72% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)

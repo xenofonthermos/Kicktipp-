@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-13T17:35:02.304Z",
+  "generatedAt": "2026-12-13T18:05:02.412Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.254,
-        "draw": 0.261,
-        "away": 0.485
+        "home": 0.469,
+        "draw": 0.224,
+        "away": 0.308
       },
-      "tip": "0:1",
-      "tipExpectedPoints": 1.339,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.235,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.1,
-        "ourProbability": 0.485,
-        "edgePct": 4.7
+        "bookmakerOdds": 11,
+        "ourProbability": 0.308,
+        "edgePct": 22.4
       },
       "homeForm": [
         "N",
@@ -152,19 +152,19 @@
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "Bayer 04 Leverkusen",
       "probabilities": {
-        "home": 0.276,
-        "draw": 0.239,
-        "away": 0.485
+        "home": 0.281,
+        "draw": 0.243,
+        "away": 0.476
       },
-      "tip": "1:2",
-      "tipExpectedPoints": 1.301,
+      "tip": "0:1",
+      "tipExpectedPoints": 1.254,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 3.9,
-        "ourProbability": 0.276,
-        "edgePct": 3.3
+        "ourProbability": 0.281,
+        "edgePct": 3.9
       },
       "homeForm": [
         "S",
@@ -181,12 +181,17 @@
         "S"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "O. Deman"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "P. Schick",
+          "F. Medina"
+        ]
       }
     },
     {
@@ -195,19 +200,19 @@
       "homeTeam": "FC Bayern München",
       "awayTeam": "SV Werder Bremen",
       "probabilities": {
-        "home": 0.709,
-        "draw": 0.154,
-        "away": 0.136
+        "home": 0.701,
+        "draw": 0.16,
+        "away": 0.139
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.722,
+      "tipExpectedPoints": 1.705,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 7.5,
-        "ourProbability": 0.136,
-        "edgePct": 1
+        "bookmakerOdds": 7.2,
+        "ourProbability": 0.139,
+        "edgePct": 0.8
       },
       "homeForm": [
         "U",
@@ -539,19 +544,19 @@
       "homeTeam": "FC Schalke 04",
       "awayTeam": "Borussia Mönchengladbach",
       "probabilities": {
-        "home": 0.366,
-        "draw": 0.247,
-        "away": 0.387
+        "home": 0.378,
+        "draw": 0.244,
+        "away": 0.378
       },
-      "tip": "0:1",
-      "tipExpectedPoints": 1.032,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.036,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 3.1,
-        "ourProbability": 0.387,
-        "edgePct": 8.2
+        "bookmakerOdds": 3.3,
+        "ourProbability": 0.378,
+        "edgePct": 9
       },
       "homeForm": [
         "N",
