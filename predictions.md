@@ -4,7 +4,7 @@ Erstellt am 2026-12-13. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 35% / 27% / 39% |
+| Bundesliga | 1. FSV Mainz 05 – SC Freiburg | 0:1 | 23% / 25% / 53% |
 | Bundesliga | TSG Hoffenheim – FC Bayern München | 1:2 | 26% / 22% / 53% |
 | Bundesliga | SV Werder Bremen – Bayer 04 Leverkusen | 0:1 | 28% / 24% / 48% |
 | Bundesliga | FC Bayern München – SV Werder Bremen | 2:0 | 72% / 15% / 13% |

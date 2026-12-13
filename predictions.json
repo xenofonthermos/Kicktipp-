@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-13T14:05:03.394Z",
+  "generatedAt": "2026-12-13T15:35:02.972Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.346,
-        "draw": 0.267,
-        "away": 0.387
+        "home": 0.225,
+        "draw": 0.25,
+        "away": 0.525
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.099,
+      "tipExpectedPoints": 1.43,
       "valueBet": {
         "market": "1x2",
-        "selection": "Auswärtssieg",
+        "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.7,
-        "ourProbability": 0.387,
-        "edgePct": 3.7
+        "bookmakerOdds": 7.5,
+        "ourProbability": 0.225,
+        "edgePct": 10.2
       },
       "homeForm": [
         "N",
@@ -410,19 +410,19 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.432,
-        "draw": 0.248,
-        "away": 0.32
+        "home": 0.425,
+        "draw": 0.251,
+        "away": 0.323
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.205,
+      "tipExpectedPoints": 1.143,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 3.9,
-        "ourProbability": 0.32,
-        "edgePct": 7.7
+        "bookmakerOdds": 3.8,
+        "ourProbability": 0.323,
+        "edgePct": 7.4
       },
       "homeForm": [
         "N",
