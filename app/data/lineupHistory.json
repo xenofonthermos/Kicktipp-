@@ -115,7 +115,8 @@
     1340538534,
     1340539385,
     1340541938,
-    1340543640
+    1340543640,
+    1340540236
   ],
   "teams": {
     "FC Bayern München": {
@@ -197,26 +198,26 @@
       }
     },
     "1. FSV Mainz 05": {
-      "matchesSeen": 12,
+      "matchesSeen": 13,
       "players": {
-        "R. Zentner": 7,
+        "R. Zentner": 8,
         "D. Kohr": 1,
-        "F. Gruber": 8,
-        "D. da Costa": 7,
-        "K. Sano": 12,
+        "F. Gruber": 9,
+        "D. da Costa": 8,
+        "K. Sano": 13,
         "P. Mwene": 9,
-        "N. Amiri": 12,
+        "N. Amiri": 13,
         "Lee Jae-Sung": 7,
-        "A. Caci": 12,
-        "P. Tietz": 10,
+        "A. Caci": 13,
+        "P. Tietz": 11,
         "S. Becker": 11,
         "A. Schwolow": 5,
         "K. Potulski": 10,
-        "S. Posch": 10,
-        "E. Martel": 3,
+        "S. Posch": 11,
+        "E. Martel": 4,
         "P. Nebel": 2,
-        "S. Widmer": 3,
-        "R. Königsdörffer": 3
+        "S. Widmer": 4,
+        "R. Königsdörffer": 4
       }
     },
     "SC Paderborn 07": {
@@ -527,19 +528,19 @@
       }
     },
     "SC Freiburg": {
-      "matchesSeen": 12,
+      "matchesSeen": 13,
       "players": {
-        "M. Backhaus": 11,
+        "M. Backhaus": 12,
         "J. Makengo": 10,
-        "P. Lienhart": 11,
-        "M. Ginter": 11,
-        "P. Treu": 10,
-        "Y. Engelhardt": 10,
-        "M. Eggestein": 11,
+        "P. Lienhart": 12,
+        "M. Ginter": 12,
+        "P. Treu": 11,
+        "Y. Engelhardt": 11,
+        "M. Eggestein": 12,
         "D. Scherhant": 10,
-        "Y. Suzuki": 9,
-        "J. Beste": 10,
-        "I. Matanović": 9,
+        "Y. Suzuki": 10,
+        "J. Beste": 11,
+        "I. Matanović": 10,
         "Mio Backhaus": 1,
         "Jordy Makengo": 1,
         "Philipp Lienhart": 1,
@@ -553,8 +554,8 @@
         "Igor Matanović": 1,
         "K. Goto": 1,
         "P. Osterhage": 1,
-        "L. Höler": 3,
-        "L. Kübler": 2,
+        "L. Höler": 4,
+        "L. Kübler": 3,
         "V. Grifo": 1,
         "Cyriaque Kalou Irié": 1
       }

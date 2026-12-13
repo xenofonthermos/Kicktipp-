@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-13T13:35:02.573Z",
+  "generatedAt": "2026-12-13T14:05:03.394Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.354,
+        "home": 0.346,
         "draw": 0.267,
-        "away": 0.379
+        "away": 0.387
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.091,
+      "tipExpectedPoints": 1.099,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.65,
-        "ourProbability": 0.379,
-        "edgePct": 2.1
+        "bookmakerOdds": 2.7,
+        "ourProbability": 0.387,
+        "edgePct": 3.7
       },
       "homeForm": [
         "N",
@@ -131,12 +131,19 @@
         "U"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "P. Mwene",
+          "S. Becker",
+          "K. Potulski"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "J. Makengo",
+          "D. Scherhant"
+        ]
       }
     },
     {
@@ -446,9 +453,9 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
       "probabilities": {
-        "home": 0.388,
-        "draw": 0.251,
-        "away": 0.36
+        "home": 0.389,
+        "draw": 0.254,
+        "away": 0.358
       },
       "tip": "1:0",
       "tipExpectedPoints": 1.091,
@@ -456,9 +463,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.8,
-        "ourProbability": 0.36,
-        "edgePct": 2.2
+        "bookmakerOdds": 2.85,
+        "ourProbability": 0.358,
+        "edgePct": 2.5
       },
       "homeForm": [
         "S",
