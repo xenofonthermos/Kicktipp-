@@ -118,7 +118,9 @@
     1340543640,
     1340540236,
     1340536832,
-    1340542789
+    1340542789,
+    1340537683,
+    1340541087
   ],
   "teams": {
     "FC Bayern München": {
@@ -275,25 +277,25 @@
       }
     },
     "Eintracht Frankfurt": {
-      "matchesSeen": 12,
+      "matchesSeen": 13,
       "players": {
-        "N. Atubolu": 12,
-        "Elias Baum": 9,
-        "J. Maluze": 2,
+        "N. Atubolu": 13,
+        "Elias Baum": 10,
+        "J. Maluze": 3,
         "R. Koch": 12,
         "K. Kosugi": 8,
-        "C. Uzun": 8,
-        "R. Onyedika": 12,
+        "C. Uzun": 9,
+        "R. Onyedika": 13,
         "A. Amaimouni": 1,
-        "F. Chaïbi": 8,
-        "J. Burkardt": 11,
-        "Y. Ebnoutalib": 9,
-        "L. Brassier": 11,
+        "F. Chaïbi": 9,
+        "J. Burkardt": 12,
+        "Y. Ebnoutalib": 10,
+        "L. Brassier": 12,
         "M. Götze": 4,
         "R. Dōan": 10,
-        "N. Aséko Nkili": 7,
+        "N. Aséko Nkili": 8,
         "N. Collins": 3,
-        "A. Knauff": 5
+        "A. Knauff": 6
       }
     },
     "1. FC Köln": {
@@ -416,58 +418,59 @@
       }
     },
     "Hamburger SV": {
-      "matchesSeen": 12,
+      "matchesSeen": 13,
       "players": {
-        "Daniel Heuer Fernandes": 12,
+        "Daniel Heuer Fernandes": 13,
         "J. Torunarigha": 5,
-        "S. Bornauw": 9,
-        "N. Capaldo": 7,
+        "S. Bornauw": 10,
+        "N. Capaldo": 8,
         "L. Lemke": 5,
         "A. Sambi Lokonga": 6,
         "N. Remberg": 5,
         "B. Jatta": 1,
-        "A. Grønbæk": 9,
-        "M. Adeline": 10,
+        "A. Grønbæk": 10,
+        "M. Adeline": 11,
         "P. Daka": 6,
         "W. Omari": 9,
-        "D. Møller Wolfe": 11,
-        "Z. El Ouahdi": 8,
-        "Fábio Vieira": 5,
+        "D. Møller Wolfe": 12,
+        "Z. El Ouahdi": 9,
+        "Fábio Vieira": 6,
         "T. Moffi": 3,
         "S. Nandja": 4,
         "Y. Poulsen": 4,
         "B. Nadir": 3,
         "M. Muheim": 5,
-        "Alexander Røssing-Lelesiit": 3,
-        "Mario Vušković": 2
+        "Alexander Røssing-Lelesiit": 4,
+        "Mario Vušković": 3,
+        "Otto Emerson Stange": 1
       }
     },
     "Borussia Mönchengladbach": {
-      "matchesSeen": 11,
+      "matchesSeen": 12,
       "players": {
         "M. Nicolas": 6,
         "L. Ullrich": 7,
-        "K. Diks": 8,
+        "K. Diks": 9,
         "K. Itakura": 4,
-        "J. Scally": 11,
+        "J. Scally": 12,
         "M. Nguefack": 1,
-        "P. Sander": 11,
+        "P. Sander": 12,
         "H. Bolin": 6,
-        "W. Mohya": 8,
-        "F. Honorat": 5,
+        "W. Mohya": 9,
+        "F. Honorat": 6,
         "T. Kleindienst": 2,
         "J. Leszczyński": 2,
-        "F. Neuhaus": 9,
+        "F. Neuhaus": 10,
         "I. Lidberg": 3,
         "D. Herold": 1,
         "R. Hack": 5,
         "K. Stöger": 1,
         "D. Hashioka": 3,
-        "F. Chiarodia": 7,
-        "Z. Uno": 7,
-        "S. Machino": 6,
-        "D. Batz": 5,
-        "J. Castrop": 3
+        "F. Chiarodia": 8,
+        "Z. Uno": 8,
+        "S. Machino": 7,
+        "D. Batz": 6,
+        "J. Castrop": 4
       }
     },
     "SV Werder Bremen": {
@@ -640,22 +643,22 @@
       }
     },
     "FC Schalke 04": {
-      "matchesSeen": 12,
+      "matchesSeen": 13,
       "players": {
-        "L. Karius": 11,
-        "H. Kuruçay": 11,
-        "N. Katić": 11,
+        "L. Karius": 12,
+        "H. Kuruçay": 12,
+        "N. Katić": 12,
         "T. Becker": 6,
-        "R. Gosens": 8,
+        "R. Gosens": 9,
         "S. Tanaka": 8,
-        "S. El-Faouzi": 10,
+        "S. El-Faouzi": 11,
         "J. Dina Ebimbe": 5,
         "A. Aouchiche": 10,
-        "K. Karaman": 9,
+        "K. Karaman": 10,
         "E. Džeko": 3,
         "J. Adamu": 6,
-        "D. Ljubičić": 6,
-        "M. Sylla": 3,
+        "D. Ljubičić": 7,
+        "M. Sylla": 4,
         "Loris Karius": 1,
         "Hasan Kuruçay": 1,
         "Nikola Katić": 1,
@@ -669,9 +672,9 @@
         "Moussa Sylla": 1,
         "M. Wöber": 1,
         "A. Gantenbein": 2,
-        "Hwang Hee-Chan": 4,
-        "M. Ayhan": 3,
-        "Vitalie  Becker": 4
+        "Hwang Hee-Chan": 5,
+        "M. Ayhan": 4,
+        "Vitalie  Becker": 5
       }
     },
     "Hansa Rostock": {
