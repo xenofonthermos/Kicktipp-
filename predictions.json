@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 13,
   "nextMatchday": 14,
-  "generatedAt": "2026-12-14T07:58:58.177Z",
+  "generatedAt": "2026-12-15T05:16:17.839Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -145,12 +145,12 @@
       "homeTeam": "Bayer 04 Leverkusen",
       "awayTeam": "Eintracht Frankfurt",
       "probabilities": {
-        "home": 0.6,
-        "draw": 0.195,
+        "home": 0.607,
+        "draw": 0.189,
         "away": 0.205
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.507,
+      "tipExpectedPoints": 1.519,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
@@ -231,18 +231,18 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "1. FC Köln",
       "probabilities": {
-        "home": 0.499,
-        "draw": 0.236,
-        "away": 0.265
+        "home": 0.49,
+        "draw": 0.242,
+        "away": 0.268
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.301,
       "valueBet": {
         "market": "1x2",
-        "selection": "Auswärtssieg",
+        "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 3.7,
-        "ourProbability": 0.265,
+        "bookmakerOdds": 1.97,
+        "ourProbability": 0.49,
         "edgePct": 0.9
       },
       "homeForm": [
@@ -274,12 +274,12 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.432,
-        "draw": 0.254,
+        "home": 0.44,
+        "draw": 0.246,
         "away": 0.314
       },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.205,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.195,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
