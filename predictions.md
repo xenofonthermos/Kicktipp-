@@ -1,16 +1,16 @@
 # Bundesliga-Prognose – Spieltag 13–14
 
-Erstellt am 2026-12-15. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-16. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Bayern München – SV Werder Bremen | 2:1 | 70% / 16% / 14% |
+| Bundesliga | FC Bayern München – SV Werder Bremen | 2:1 | 71% / 16% / 14% |
 | Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 61% / 19% / 21% |
 | Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 66% / 18% / 16% |
-| Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 49% / 24% / 27% |
-| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 44% / 25% / 31% |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 39% / 25% / 36% |
-| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 50% / 23% / 27% |
+| Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 50% / 23% / 27% |
+| Bundesliga | SV 07 Elversberg – Hamburger SV | 1:0 | 43% / 25% / 32% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 0:1 | 38% / 25% / 37% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 51% / 23% / 26% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 28% / 24% / 49% |
 | Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 2:1 | 37% / 24% / 39% |
 | 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 13% / 16% / 72% |
