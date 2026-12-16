@@ -1,4 +1,4 @@
-# Bundesliga-Prognose – Spieltag 13–14
+# Bundesliga-Prognose – Spieltag 14–15
 
 Erstellt am 2026-12-16. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
@@ -9,10 +9,19 @@ Erstellt am 2026-12-16. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 66% / 18% / 16% |
 | Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 50% / 23% / 27% |
 | Bundesliga | SV 07 Elversberg – Hamburger SV | 1:0 | 43% / 25% / 32% |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 0:1 | 38% / 25% / 37% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 38% / 25% / 37% |
 | Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 51% / 23% / 26% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 28% / 24% / 49% |
 | Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 2:1 | 37% / 24% / 39% |
+| Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 64% / 19% / 17% |
+| Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 51% / 22% / 27% |
+| Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 62% / 19% / 19% |
+| Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 69% / 17% / 14% |
+| Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 25% / 46% |
+| Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 18% / 19% / 63% |
+| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 16% / 16% / 68% |
+| Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 2:1 | 58% / 21% / 22% |
+| Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 20% / 20% / 60% |
 | 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 13% / 16% / 72% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)

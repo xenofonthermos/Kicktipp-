@@ -4171,7 +4171,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83273,
       "status": "pending"
     },
@@ -4180,16 +4180,16 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
       "kickoffUtc": "2026-12-19T17:30:00.000Z",
-      "tip": "0:1",
+      "tip": "2:1",
       "probabilities": {
-        "home": 0.379,
-        "draw": 0.251,
+        "home": 0.384,
+        "draw": 0.246,
         "away": 0.37
       },
       "baselines": {
         "immer21": "2:1",
         "favorit": "2:1",
-        "basis": "0:1"
+        "basis": "2:1"
       },
       "eloProbabilities": {
         "home": 0.346,
@@ -4197,16 +4197,16 @@
         "away": 0.383
       },
       "marketProbabilities": {
-        "home": 0.412,
-        "draw": 0.231,
-        "away": 0.357
+        "home": 0.422,
+        "draw": 0.221,
+        "away": 0.358
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83274,
       "status": "pending"
     },
@@ -4241,7 +4241,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83275,
       "status": "pending"
     },
@@ -4276,7 +4276,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83276,
       "status": "pending"
     },
@@ -4311,7 +4311,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83277,
       "status": "pending"
     },
@@ -4346,7 +4346,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83278,
       "status": "pending"
     },
@@ -4381,7 +4381,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83279,
       "status": "pending"
     },
@@ -4416,7 +4416,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83280,
       "status": "pending"
     },
@@ -4451,8 +4451,323 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 83281,
+      "status": "pending"
+    },
+    "83282": {
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "1. FSV Mainz 05",
+      "kickoffUtc": "2027-01-08T19:30:00.000Z",
+      "tip": "2:1",
+      "probabilities": {
+        "home": 0.643,
+        "draw": 0.186,
+        "away": 0.171
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "2:1",
+        "basis": "2:1"
+      },
+      "eloProbabilities": {
+        "home": 0.682,
+        "draw": 0.166,
+        "away": 0.152
+      },
+      "marketProbabilities": {
+        "home": 0.604,
+        "draw": 0.206,
+        "away": 0.19
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83282,
+      "status": "pending"
+    },
+    "83283": {
+      "league": "Bundesliga",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "FC Augsburg",
+      "kickoffUtc": "2027-01-09T14:30:00.000Z",
+      "tip": "2:1",
+      "probabilities": {
+        "home": 0.511,
+        "draw": 0.217,
+        "away": 0.272
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "2:1",
+        "basis": "2:1"
+      },
+      "eloProbabilities": {
+        "home": 0.486,
+        "draw": 0.232,
+        "away": 0.282
+      },
+      "marketProbabilities": {
+        "home": 0.535,
+        "draw": 0.202,
+        "away": 0.263
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83283,
+      "status": "pending"
+    },
+    "83284": {
+      "league": "Bundesliga",
+      "homeTeam": "TSG Hoffenheim",
+      "awayTeam": "SV 07 Elversberg",
+      "kickoffUtc": "2027-01-09T14:30:00.000Z",
+      "tip": "2:1",
+      "probabilities": {
+        "home": 0.622,
+        "draw": 0.187,
+        "away": 0.191
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "2:1",
+        "basis": "2:1"
+      },
+      "eloProbabilities": {
+        "home": 0.677,
+        "draw": 0.167,
+        "away": 0.156
+      },
+      "marketProbabilities": {
+        "home": 0.568,
+        "draw": 0.206,
+        "away": 0.226
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83284,
+      "status": "pending"
+    },
+    "83285": {
+      "league": "Bundesliga",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "FC Schalke 04",
+      "kickoffUtc": "2027-01-09T14:30:00.000Z",
+      "tip": "2:1",
+      "probabilities": {
+        "home": 0.692,
+        "draw": 0.172,
+        "away": 0.136
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "2:1",
+        "basis": "2:1"
+      },
+      "eloProbabilities": {
+        "home": 0.773,
+        "draw": 0.137,
+        "away": 0.09
+      },
+      "marketProbabilities": {
+        "home": 0.612,
+        "draw": 0.206,
+        "away": 0.182
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83285,
+      "status": "pending"
+    },
+    "83286": {
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "FC Bayern München",
+      "kickoffUtc": "2027-01-09T17:30:00.000Z",
+      "tip": "1:2",
+      "probabilities": {
+        "home": 0.155,
+        "draw": 0.163,
+        "away": 0.681
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "1:2",
+        "basis": "1:2"
+      },
+      "eloProbabilities": {
+        "home": 0.185,
+        "draw": 0.181,
+        "away": 0.634
+      },
+      "marketProbabilities": {
+        "home": 0.126,
+        "draw": 0.146,
+        "away": 0.728
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83286,
+      "status": "pending"
+    },
+    "83287": {
+      "league": "Bundesliga",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "Bayer 04 Leverkusen",
+      "kickoffUtc": "2027-01-10T16:30:00.000Z",
+      "tip": "1:2",
+      "probabilities": {
+        "home": 0.203,
+        "draw": 0.2,
+        "away": 0.597
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "1:2",
+        "basis": "1:2"
+      },
+      "eloProbabilities": {
+        "home": 0.228,
+        "draw": 0.203,
+        "away": 0.569
+      },
+      "marketProbabilities": {
+        "home": 0.179,
+        "draw": 0.197,
+        "away": 0.624
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83287,
+      "status": "pending"
+    },
+    "83288": {
+      "league": "Bundesliga",
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "SC Freiburg",
+      "kickoffUtc": "2027-01-09T14:30:00.000Z",
+      "tip": "0:1",
+      "probabilities": {
+        "home": 0.291,
+        "draw": 0.25,
+        "away": 0.459
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "1:2",
+        "basis": "0:1"
+      },
+      "eloProbabilities": {
+        "home": 0.276,
+        "draw": 0.229,
+        "away": 0.495
+      },
+      "marketProbabilities": {
+        "home": 0.306,
+        "draw": 0.271,
+        "away": 0.422
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83288,
+      "status": "pending"
+    },
+    "83289": {
+      "league": "Bundesliga",
+      "homeTeam": "SV Werder Bremen",
+      "awayTeam": "1. FC Union Berlin",
+      "kickoffUtc": "2027-01-10T14:30:00.000Z",
+      "tip": "2:1",
+      "probabilities": {
+        "home": 0.58,
+        "draw": 0.205,
+        "away": 0.215
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "2:1",
+        "basis": "2:1"
+      },
+      "eloProbabilities": {
+        "home": 0.567,
+        "draw": 0.204,
+        "away": 0.229
+      },
+      "marketProbabilities": {
+        "home": 0.592,
+        "draw": 0.206,
+        "away": 0.202
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83289,
+      "status": "pending"
+    },
+    "83290": {
+      "league": "Bundesliga",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "RB Leipzig",
+      "kickoffUtc": "2027-01-09T14:30:00.000Z",
+      "tip": "1:2",
+      "probabilities": {
+        "home": 0.181,
+        "draw": 0.189,
+        "away": 0.63
+      },
+      "baselines": {
+        "immer21": "2:1",
+        "favorit": "1:2",
+        "basis": "1:2"
+      },
+      "eloProbabilities": {
+        "home": 0.157,
+        "draw": 0.168,
+        "away": 0.676
+      },
+      "marketProbabilities": {
+        "home": 0.206,
+        "draw": 0.21,
+        "away": 0.584
+      },
+      "params": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "recordedAt": "2026-12-16T12:28:57.154Z",
+      "matchId": 83290,
       "status": "pending"
     },
     "84745": {
@@ -5025,7 +5340,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.5
       },
-      "recordedAt": "2026-12-16T01:17:32.069Z",
+      "recordedAt": "2026-12-16T12:28:57.154Z",
       "matchId": 84916,
       "status": "pending"
     }

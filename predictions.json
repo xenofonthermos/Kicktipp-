@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "matchday": 13,
-  "nextMatchday": 14,
-  "generatedAt": "2026-12-16T01:17:32.069Z",
+  "matchday": 14,
+  "nextMatchday": 15,
+  "generatedAt": "2026-12-16T12:28:57.154Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -317,19 +317,19 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
       "probabilities": {
-        "home": 0.379,
-        "draw": 0.251,
+        "home": 0.384,
+        "draw": 0.246,
         "away": 0.37
       },
-      "tip": "0:1",
-      "tipExpectedPoints": 1.032,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.036,
       "valueBet": {
         "market": "1x2",
         "selection": "Remis",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.1,
-        "ourProbability": 0.251,
-        "edgePct": 2
+        "bookmakerOdds": 4.3,
+        "ourProbability": 0.246,
+        "edgePct": 2.5
       },
       "homeForm": [
         "S",
@@ -473,6 +473,393 @@
         "U",
         "N",
         "U"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-08T20:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Dortmund",
+      "awayTeam": "1. FSV Mainz 05",
+      "probabilities": {
+        "home": 0.643,
+        "draw": 0.186,
+        "away": 0.171
+      },
+      "tip": "2:1",
+      "tipExpectedPoints": 1.615,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Heimsieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 1.57,
+        "ourProbability": 0.643,
+        "edgePct": 3.9
+      },
+      "homeForm": [
+        "S",
+        "S",
+        "N",
+        "S",
+        "S"
+      ],
+      "awayForm": [
+        "N",
+        "N",
+        "S",
+        "S",
+        "N"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-09T15:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "VfB Stuttgart",
+      "awayTeam": "FC Augsburg",
+      "probabilities": {
+        "home": 0.511,
+        "draw": 0.217,
+        "away": 0.272
+      },
+      "tip": "2:1",
+      "tipExpectedPoints": 1.33,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Remis",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 4.7,
+        "ourProbability": 0.217,
+        "edgePct": 1.5
+      },
+      "homeForm": [
+        "S",
+        "U",
+        "U",
+        "N",
+        "S"
+      ],
+      "awayForm": [
+        "N",
+        "S",
+        "S",
+        "S",
+        "N"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-09T15:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "TSG Hoffenheim",
+      "awayTeam": "SV 07 Elversberg",
+      "probabilities": {
+        "home": 0.622,
+        "draw": 0.187,
+        "away": 0.191
+      },
+      "tip": "2:1",
+      "tipExpectedPoints": 1.567,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Heimsieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 1.67,
+        "ourProbability": 0.622,
+        "edgePct": 5.4
+      },
+      "homeForm": [
+        "S",
+        "N",
+        "N",
+        "U",
+        "S"
+      ],
+      "awayForm": [
+        "N",
+        "N",
+        "N",
+        "S",
+        "S"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-09T15:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "Eintracht Frankfurt",
+      "awayTeam": "FC Schalke 04",
+      "probabilities": {
+        "home": 0.692,
+        "draw": 0.172,
+        "away": 0.136
+      },
+      "tip": "2:1",
+      "tipExpectedPoints": 1.709,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Heimsieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 1.55,
+        "ourProbability": 0.692,
+        "edgePct": 8.1
+      },
+      "homeForm": [
+        "U",
+        "S",
+        "U",
+        "S",
+        "U"
+      ],
+      "awayForm": [
+        "N",
+        "U",
+        "N",
+        "N",
+        "S"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-09T15:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "1. FC Köln",
+      "awayTeam": "SC Freiburg",
+      "probabilities": {
+        "home": 0.291,
+        "draw": 0.25,
+        "away": 0.459
+      },
+      "tip": "0:1",
+      "tipExpectedPoints": 1.254,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Auswärtssieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 2.25,
+        "ourProbability": 0.459,
+        "edgePct": 3.7
+      },
+      "homeForm": [
+        "N",
+        "U",
+        "S",
+        "N",
+        "S"
+      ],
+      "awayForm": [
+        "S",
+        "S",
+        "U",
+        "U",
+        "S"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-09T15:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "SC Paderborn 07",
+      "awayTeam": "RB Leipzig",
+      "probabilities": {
+        "home": 0.181,
+        "draw": 0.189,
+        "away": 0.63
+      },
+      "tip": "1:2",
+      "tipExpectedPoints": 1.567,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Auswärtssieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 1.62,
+        "ourProbability": 0.63,
+        "edgePct": 4.6
+      },
+      "homeForm": [
+        "U",
+        "N",
+        "S",
+        "N",
+        "N"
+      ],
+      "awayForm": [
+        "S",
+        "S",
+        "U",
+        "N",
+        "N"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-09T18:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "Borussia Mönchengladbach",
+      "awayTeam": "FC Bayern München",
+      "probabilities": {
+        "home": 0.155,
+        "draw": 0.163,
+        "away": 0.681
+      },
+      "tip": "1:2",
+      "tipExpectedPoints": 1.61,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Heimsieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 7.5,
+        "ourProbability": 0.155,
+        "edgePct": 2.9
+      },
+      "homeForm": [
+        "N",
+        "N",
+        "U",
+        "N",
+        "U"
+      ],
+      "awayForm": [
+        "S",
+        "U",
+        "U",
+        "S",
+        "N"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-10T15:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "SV Werder Bremen",
+      "awayTeam": "1. FC Union Berlin",
+      "probabilities": {
+        "home": 0.58,
+        "draw": 0.205,
+        "away": 0.215
+      },
+      "tip": "2:1",
+      "tipExpectedPoints": 1.472,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Auswärtssieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 4.7,
+        "ourProbability": 0.215,
+        "edgePct": 1.4
+      },
+      "homeForm": [
+        "N",
+        "S",
+        "U",
+        "N",
+        "N"
+      ],
+      "awayForm": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "homeLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      },
+      "awayLineup": {
+        "confirmed": false,
+        "missingRegulars": []
+      }
+    },
+    {
+      "matchDateTime": "2027-01-10T17:30:00",
+      "league": "Bundesliga",
+      "homeTeam": "Hamburger SV",
+      "awayTeam": "Bayer 04 Leverkusen",
+      "probabilities": {
+        "home": 0.203,
+        "draw": 0.2,
+        "away": 0.597
+      },
+      "tip": "1:2",
+      "tipExpectedPoints": 1.507,
+      "valueBet": {
+        "market": "1x2",
+        "selection": "Heimsieg",
+        "bookmaker": "Tipico",
+        "bookmakerOdds": 5.3,
+        "ourProbability": 0.203,
+        "edgePct": 2.4
+      },
+      "homeForm": [
+        "S",
+        "N",
+        "U",
+        "S",
+        "N"
+      ],
+      "awayForm": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
       ],
       "homeLineup": {
         "confirmed": false,
