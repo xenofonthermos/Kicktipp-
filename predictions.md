@@ -1,6 +1,6 @@
 # Bundesliga-Prognose – Spieltag 14–15
 
-Erstellt am 2026-12-16. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-17. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
@@ -9,7 +9,7 @@ Erstellt am 2026-12-16. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 67% / 17% / 16% |
 | Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 49% / 23% / 28% |
 | Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 44% / 25% / 31% |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 38% / 25% / 37% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 39% / 25% / 36% |
 | Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 51% / 23% / 26% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 28% / 24% / 49% |
 | Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 2:1 | 37% / 24% / 39% |

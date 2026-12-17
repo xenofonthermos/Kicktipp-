@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-16T21:47:02.672Z",
+  "generatedAt": "2026-12-17T09:58:22.214Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -231,9 +231,9 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "1. FC Köln",
       "probabilities": {
-        "home": 0.49,
-        "draw": 0.229,
-        "away": 0.281
+        "home": 0.492,
+        "draw": 0.232,
+        "away": 0.276
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.295,
@@ -241,9 +241,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.97,
-        "ourProbability": 0.49,
-        "edgePct": 0.9
+        "bookmakerOdds": 1.95,
+        "ourProbability": 0.492,
+        "edgePct": 0.7
       },
       "homeForm": [
         "N",
@@ -275,8 +275,8 @@
       "awayTeam": "Hamburger SV",
       "probabilities": {
         "home": 0.44,
-        "draw": 0.248,
-        "away": 0.312
+        "draw": 0.246,
+        "away": 0.314
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.195,
@@ -284,9 +284,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.2,
-        "ourProbability": 0.312,
-        "edgePct": 8.6
+        "bookmakerOdds": 4.1,
+        "ourProbability": 0.314,
+        "edgePct": 8.3
       },
       "homeForm": [
         "N",
@@ -317,18 +317,18 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
       "probabilities": {
-        "home": 0.384,
-        "draw": 0.249,
-        "away": 0.367
+        "home": 0.388,
+        "draw": 0.251,
+        "away": 0.36
       },
-      "tip": "2:1",
-      "tipExpectedPoints": 1.036,
+      "tip": "1:0",
+      "tipExpectedPoints": 1.091,
       "valueBet": {
         "market": "1x2",
-        "selection": "Remis",
+        "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.2,
-        "ourProbability": 0.249,
+        "bookmakerOdds": 2.8,
+        "ourProbability": 0.36,
         "edgePct": 2.2
       },
       "homeForm": [
@@ -360,18 +360,18 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.507,
+        "home": 0.511,
         "draw": 0.233,
-        "away": 0.26
+        "away": 0.257
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.349,
       "valueBet": {
         "market": "1x2",
-        "selection": "Heimsieg",
+        "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.9,
-        "ourProbability": 0.507,
+        "bookmakerOdds": 3.8,
+        "ourProbability": 0.257,
         "edgePct": 0.7
       },
       "homeForm": [
