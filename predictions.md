@@ -4,15 +4,15 @@ Erstellt am 2026-12-18. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Bayern München – SV Werder Bremen | 2:1 | 70% / 16% / 14% |
+| Bundesliga | FC Bayern München – SV Werder Bremen | 2:1 | 71% / 16% / 14% |
 | Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 61% / 19% / 21% |
-| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 67% / 17% / 16% |
+| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 66% / 18% / 16% |
 | Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 49% / 24% / 27% |
-| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 44% / 25% / 31% |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 41% / 25% / 34% |
-| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 51% / 23% / 26% |
+| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 45% / 24% / 31% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 41% / 24% / 35% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 1:0 | 51% / 24% / 25% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 28% / 23% / 49% |
-| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 2:1 | 37% / 24% / 39% |
+| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 0:1 | 37% / 25% / 39% |
 | Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 64% / 19% / 17% |
 | Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 51% / 22% / 27% |
 | Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 62% / 19% / 19% |
