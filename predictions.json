@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-18T18:35:01.898Z",
+  "generatedAt": "2026-12-18T19:05:02.614Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -274,9 +274,9 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.448,
+        "home": 0.453,
         "draw": 0.243,
-        "away": 0.309
+        "away": 0.304
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.195,
@@ -284,9 +284,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.3,
-        "ourProbability": 0.309,
-        "edgePct": 8.8
+        "bookmakerOdds": 4.5,
+        "ourProbability": 0.304,
+        "edgePct": 9.3
       },
       "homeForm": [
         "N",
@@ -403,9 +403,9 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "TSG Hoffenheim",
       "probabilities": {
-        "home": 0.276,
-        "draw": 0.236,
-        "away": 0.489
+        "home": 0.279,
+        "draw": 0.233,
+        "away": 0.488
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.295,
@@ -413,9 +413,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4,
-        "ourProbability": 0.276,
-        "edgePct": 3.8
+        "bookmakerOdds": 3.9,
+        "ourProbability": 0.279,
+        "edgePct": 3.5
       },
       "homeForm": [
         "N",
