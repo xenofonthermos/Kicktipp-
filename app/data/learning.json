@@ -4,33 +4,33 @@
     "drawFactor": 1,
     "marketBlendWeight": 0.9
   },
-  "sample": 135,
+  "sample": 139,
   "updatedAt": "2026-12-19T06:06:11.846Z",
-  "activeAvg": 1.356,
   "lastEvaluation": {
-    "at": "2026-12-19T06:06:11.846Z",
+    "at": "2026-12-19T16:35:02.047Z",
     "tips": {
-      "sample": 135,
-      "recentSample": 54,
-      "activeAvg": 1.356,
-      "activeRecentAvg": 1.593,
-      "activeLogLikelihood": -3.3737,
-      "defaultAvg": 1.356,
-      "bestAvg": 1.4,
-      "bestRecentAvg": 1.593,
-      "bestLogLikelihood": -3.3688,
+      "sample": 139,
+      "recentSample": 56,
+      "activeAvg": 1.353,
+      "activeRecentAvg": 1.625,
+      "activeLogLikelihood": -3.3593,
+      "defaultAvg": 1.353,
+      "bestAvg": 1.309,
+      "bestRecentAvg": 1.589,
+      "bestLogLikelihood": -3.3519,
       "bestParams": {
         "goalScale": 1.05,
-        "drawFactor": 1.2
+        "drawFactor": 1.3
       }
     },
     "blend": {
-      "sample": 64,
-      "activeLogLoss": 0.9744,
+      "sample": 68,
+      "activeLogLoss": 0.9667,
       "bestWeight": 0.9,
-      "bestLogLoss": 0.9689
+      "bestLogLoss": 0.9667
     }
   },
+  "activeAvg": 1.353,
   "history": [
     {
       "at": "2026-12-19T06:06:11.846Z",
