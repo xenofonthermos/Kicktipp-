@@ -4,23 +4,23 @@ Erstellt am 2026-12-19. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 61% / 19% / 20% |
-| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 68% / 17% / 15% |
-| Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 49% / 24% / 27% |
-| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 45% / 24% / 31% |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 44% / 24% / 32% |
-| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 49% / 24% / 26% |
-| Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 28% / 23% / 49% |
-| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 0:1 | 37% / 25% / 39% |
-| Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 64% / 19% / 17% |
-| Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 51% / 22% / 27% |
-| Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 62% / 19% / 19% |
-| Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 69% / 17% / 14% |
-| Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 25% / 46% |
-| Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 18% / 19% / 63% |
-| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 15% / 16% / 68% |
-| Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 2:1 | 58% / 21% / 22% |
-| Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 20% / 20% / 60% |
+| Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 68% / 17% / 16% |
+| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 65% / 19% / 16% |
+| Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 1:0 | 47% / 25% / 29% |
+| Bundesliga | SV 07 Elversberg – Hamburger SV | 1:0 | 55% / 23% / 23% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 49% / 21% / 30% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 1:0 | 48% / 26% / 26% |
+| Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 25% / 22% / 53% |
+| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 1:0 | 43% / 25% / 32% |
+| Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 61% / 20% / 19% |
+| Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 53% / 21% / 27% |
+| Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 58% / 20% / 22% |
+| Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 63% / 20% / 17% |
+| Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 30% / 27% / 43% |
+| Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 20% / 21% / 59% |
+| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 13% / 15% / 72% |
+| Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 2:1 | 59% / 21% / 21% |
+| Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 18% / 20% / 62% |
 | 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 13% / 16% / 72% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
