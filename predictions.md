@@ -4,8 +4,8 @@ Erstellt am 2026-12-19. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 48% / 22% / 30% |
-| Bundesliga | SC Freiburg – VfB Stuttgart | 1:0 | 49% / 25% / 26% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 49% / 21% / 30% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 1:0 | 48% / 26% / 26% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 25% / 22% / 53% |
 | Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 1:0 | 43% / 25% / 32% |
 | Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 61% / 20% / 19% |
