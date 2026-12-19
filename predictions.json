@@ -2,12 +2,12 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-18T19:05:02.614Z",
+  "generatedAt": "2026-12-19T06:06:11.846Z",
   "eloRanking": [
     {
       "rank": 1,
       "teamName": "FC Bayern München",
-      "rating": 1858
+      "rating": 1863
     },
     {
       "rank": 2,
@@ -52,7 +52,7 @@
     {
       "rank": 10,
       "teamName": "SV Werder Bremen",
-      "rating": 1660
+      "rating": 1655
     },
     {
       "rank": 11,
@@ -96,49 +96,6 @@
     }
   ],
   "matches": [
-    {
-      "matchDateTime": "2026-12-18T20:30:00",
-      "league": "Bundesliga",
-      "homeTeam": "FC Bayern München",
-      "awayTeam": "SV Werder Bremen",
-      "probabilities": {
-        "home": 0.721,
-        "draw": 0.148,
-        "away": 0.131
-      },
-      "tip": "2:0",
-      "tipExpectedPoints": 1.738,
-      "valueBet": {
-        "market": "1x2",
-        "selection": "Auswärtssieg",
-        "bookmaker": "Tipico",
-        "bookmakerOdds": 8.5,
-        "ourProbability": 0.131,
-        "edgePct": 2
-      },
-      "homeForm": [
-        "S",
-        "U",
-        "U",
-        "S",
-        "N"
-      ],
-      "awayForm": [
-        "N",
-        "S",
-        "U",
-        "N",
-        "N"
-      ],
-      "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
-      },
-      "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
-      }
-    },
     {
       "matchDateTime": "2026-12-19T15:30:00",
       "league": "Bundesliga",
@@ -188,19 +145,19 @@
       "homeTeam": "FC Augsburg",
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
-        "home": 0.672,
+        "home": 0.678,
         "draw": 0.174,
-        "away": 0.154
+        "away": 0.148
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.663,
+      "tipExpectedPoints": 1.685,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.55,
-        "ourProbability": 0.672,
-        "edgePct": 6
+        "bookmakerOdds": 1.52,
+        "ourProbability": 0.678,
+        "edgePct": 5.4
       },
       "homeForm": [
         "N",
@@ -274,9 +231,9 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.453,
+        "home": 0.448,
         "draw": 0.243,
-        "away": 0.304
+        "away": 0.309
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.195,
@@ -284,9 +241,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.5,
-        "ourProbability": 0.304,
-        "edgePct": 9.3
+        "bookmakerOdds": 4.3,
+        "ourProbability": 0.309,
+        "edgePct": 8.8
       },
       "homeForm": [
         "N",
@@ -317,19 +274,19 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "Borussia Dortmund",
       "probabilities": {
-        "home": 0.414,
-        "draw": 0.246,
-        "away": 0.34
+        "home": 0.436,
+        "draw": 0.241,
+        "away": 0.323
       },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.143,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.195,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 3.2,
-        "ourProbability": 0.34,
-        "edgePct": 4.3
+        "bookmakerOdds": 3.6,
+        "ourProbability": 0.323,
+        "edgePct": 6
       },
       "homeForm": [
         "S",
@@ -360,8 +317,8 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.497,
-        "draw": 0.239,
+        "home": 0.494,
+        "draw": 0.243,
         "away": 0.264
       },
       "tip": "2:1",
@@ -370,9 +327,9 @@
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.97,
-        "ourProbability": 0.497,
-        "edgePct": 1.7
+        "bookmakerOdds": 2,
+        "ourProbability": 0.494,
+        "edgePct": 2
       },
       "homeForm": [
         "S",
@@ -748,18 +705,18 @@
       "awayTeam": "FC Bayern München",
       "probabilities": {
         "home": 0.153,
-        "draw": 0.17,
-        "away": 0.677
+        "draw": 0.162,
+        "away": 0.684
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.616,
+      "tipExpectedPoints": 1.61,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 7.8,
+        "bookmakerOdds": 7.5,
         "ourProbability": 0.153,
-        "edgePct": 3.1
+        "edgePct": 2.7
       },
       "homeForm": [
         "N",
@@ -769,11 +726,11 @@
         "U"
       ],
       "awayForm": [
-        "S",
         "U",
         "U",
         "S",
-        "N"
+        "N",
+        "S"
       ],
       "homeLineup": {
         "confirmed": false,
@@ -790,9 +747,9 @@
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "1. FC Union Berlin",
       "probabilities": {
-        "home": 0.58,
-        "draw": 0.205,
-        "away": 0.215
+        "home": 0.576,
+        "draw": 0.206,
+        "away": 0.218
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.472,
@@ -801,13 +758,13 @@
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 4.7,
-        "ourProbability": 0.215,
-        "edgePct": 1.4
+        "ourProbability": 0.218,
+        "edgePct": 1.6
       },
       "homeForm": [
-        "N",
         "S",
         "U",
+        "N",
         "N",
         "N"
       ],
@@ -908,40 +865,40 @@
     }
   ],
   "valueBetTrackRecord": {
-    "resolvedBets": 117,
+    "resolvedBets": 118,
     "wins": 40,
-    "losses": 77,
-    "profitUnits": -15.72,
-    "roiPercent": -13.4
+    "losses": 78,
+    "profitUnits": -16.72,
+    "roiPercent": -14.2
   },
   "tipTrackRecord": {
-    "resolvedTips": 134,
-    "points": 179,
-    "avgPoints": 1.34,
+    "resolvedTips": 135,
+    "points": 183,
+    "avgPoints": 1.36,
     "distribution": {
       "0": 63,
       "2": 43,
       "3": 19,
-      "4": 9
+      "4": 10
     },
     "baselines": {
       "immer21": {
         "label": "Immer 2:1",
-        "points": 171,
-        "games": 134,
+        "points": 173,
+        "games": 135,
         "avgPoints": 1.28
       },
       "favorit": {
         "label": "Favorit 2:1 / 1:2",
-        "points": 197,
-        "games": 134,
+        "points": 199,
+        "games": 135,
         "avgPoints": 1.47
       },
       "basis": {
         "label": "Modell ohne Lernen",
-        "points": 179,
-        "games": 134,
-        "avgPoints": 1.34
+        "points": 183,
+        "games": 135,
+        "avgPoints": 1.36
       }
     }
   },
@@ -949,12 +906,12 @@
     "params": {
       "goalScale": 1,
       "drawFactor": 1,
-      "marketBlendWeight": 0.5
+      "marketBlendWeight": 0.9
     },
-    "sample": 134,
-    "updatedAt": null,
-    "changes": 0,
-    "activeAvg": 1.336,
-    "defaultAvg": 1.336
+    "sample": 135,
+    "updatedAt": "2026-12-19T06:06:11.846Z",
+    "changes": 1,
+    "activeAvg": 1.356,
+    "defaultAvg": 1.356
   }
 }

@@ -1,16 +1,15 @@
 # Bundesliga-Prognose – Spieltag 14–15
 
-Erstellt am 2026-12-18. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-19. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | FC Bayern München – SV Werder Bremen | 2:0 | 72% / 15% / 13% |
 | Bundesliga | Bayer 04 Leverkusen – Eintracht Frankfurt | 2:1 | 61% / 19% / 20% |
-| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 67% / 17% / 15% |
+| Bundesliga | FC Augsburg – SC Paderborn 07 | 2:1 | 68% / 17% / 15% |
 | Bundesliga | 1. FSV Mainz 05 – 1. FC Köln | 2:1 | 49% / 24% / 27% |
-| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 45% / 24% / 30% |
-| Bundesliga | RB Leipzig – Borussia Dortmund | 1:0 | 41% / 25% / 34% |
-| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 50% / 24% / 26% |
+| Bundesliga | SV 07 Elversberg – Hamburger SV | 2:1 | 45% / 24% / 31% |
+| Bundesliga | RB Leipzig – Borussia Dortmund | 2:1 | 44% / 24% / 32% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 2:1 | 49% / 24% / 26% |
 | Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 28% / 23% / 49% |
 | Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 0:1 | 37% / 25% / 39% |
 | Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 64% / 19% / 17% |
@@ -19,7 +18,7 @@ Erstellt am 2026-12-18. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 69% / 17% / 14% |
 | Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 25% / 46% |
 | Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 18% / 19% / 63% |
-| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 15% / 17% / 68% |
+| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 15% / 16% / 68% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 2:1 | 58% / 21% / 22% |
 | Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 20% / 20% / 60% |
 | 3. Liga | Fortuna Düsseldorf – Rot-Weiss Essen | 1:2 | 13% / 16% / 72% |
@@ -28,7 +27,7 @@ Erstellt am 2026-12-18. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Rang | Team | Rating |
 | --- | --- | --- |
-| 1 | FC Bayern München | 1858 |
+| 1 | FC Bayern München | 1863 |
 | 2 | Borussia Dortmund | 1846 |
 | 3 | Bayer 04 Leverkusen | 1817 |
 | 4 | SC Freiburg | 1778 |
@@ -37,7 +36,7 @@ Erstellt am 2026-12-18. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | 7 | VfB Stuttgart | 1728 |
 | 8 | FC Augsburg | 1698 |
 | 9 | TSG Hoffenheim | 1689 |
-| 10 | SV Werder Bremen | 1660 |
+| 10 | SV Werder Bremen | 1655 |
 | 11 | 1. FSV Mainz 05 | 1651 |
 | 12 | 1. FC Köln | 1612 |
 | 13 | Hamburger SV | 1593 |
@@ -49,12 +48,12 @@ Erstellt am 2026-12-18. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 ## Kicktipp-Bilanz (bisher ausgewertete Tipps)
 
-179 Punkte aus 134 Spielen (Ø 1.34 je Spiel). Vergleich: Immer 2:1 Ø 1.28, Favorit 2:1 / 1:2 Ø 1.47, Modell ohne Lernen Ø 1.34.
+183 Punkte aus 135 Spielen (Ø 1.36 je Spiel). Vergleich: Immer 2:1 Ø 1.28, Favorit 2:1 / 1:2 Ø 1.47, Modell ohne Lernen Ø 1.36.
 
 ## Lernschleife
 
-Aktive Parameter: Torerwartung ×1, Remis-Gewicht ×1, Markt-Gewicht 0.5. Rückblickend auf 134 Spiele: Ø 1.34 Punkte (Ausgangsmodell Ø 1.34). Bisher 0 Anpassung(en).
+Aktive Parameter: Torerwartung ×1, Remis-Gewicht ×1, Markt-Gewicht 0.9. Rückblickend auf 135 Spiele: Ø 1.36 Punkte (Ausgangsmodell Ø 1.36). Bisher 1 Anpassung(en).
 
 ## Tipico-Erfolgsbilanz (bisher entschiedene Wett-Tipps)
 
-40 von 117 richtig, Bilanz -15.72 Einheiten (-13.4% ROI bei 1 Einheit Einsatz je Tipp). Reine Information, keine Wettempfehlung — siehe RISKS.md.
+40 von 118 richtig, Bilanz -16.72 Einheiten (-14.2% ROI bei 1 Einheit Einsatz je Tipp). Reine Information, keine Wettempfehlung — siehe RISKS.md.

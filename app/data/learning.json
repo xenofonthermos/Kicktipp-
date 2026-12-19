@@ -2,34 +2,51 @@
   "params": {
     "goalScale": 1,
     "drawFactor": 1,
-    "marketBlendWeight": 0.5
+    "marketBlendWeight": 0.9
   },
-  "sample": 134,
-  "updatedAt": null,
-  "activeAvg": 1.336,
+  "sample": 135,
+  "updatedAt": "2026-12-19T06:06:11.846Z",
   "lastEvaluation": {
-    "at": "2026-12-14T07:58:58.177Z",
+    "at": "2026-12-19T06:06:11.846Z",
     "tips": {
-      "sample": 134,
+      "sample": 135,
       "recentSample": 54,
-      "activeAvg": 1.336,
-      "activeRecentAvg": 1.556,
-      "activeLogLikelihood": -3.3809,
-      "defaultAvg": 1.336,
-      "bestAvg": 1.388,
-      "bestRecentAvg": 1.574,
-      "bestLogLikelihood": -3.3752,
+      "activeAvg": 1.356,
+      "activeRecentAvg": 1.593,
+      "activeLogLikelihood": -3.3737,
+      "defaultAvg": 1.356,
+      "bestAvg": 1.4,
+      "bestRecentAvg": 1.593,
+      "bestLogLikelihood": -3.3688,
       "bestParams": {
         "goalScale": 1.05,
         "drawFactor": 1.2
       }
     },
     "blend": {
-      "sample": 63,
-      "activeLogLoss": 0.9847,
+      "sample": 64,
+      "activeLogLoss": 0.9744,
       "bestWeight": 0.9,
-      "bestLogLoss": 0.9797
+      "bestLogLoss": 0.9689
     }
   },
-  "history": []
+  "activeAvg": 1.356,
+  "history": [
+    {
+      "at": "2026-12-19T06:06:11.846Z",
+      "sample": 135,
+      "from": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.5
+      },
+      "to": {
+        "goalScale": 1,
+        "drawFactor": 1,
+        "marketBlendWeight": 0.9
+      },
+      "avgBefore": 1.356,
+      "avgAfter": 1.356
+    }
+  ]
 }
