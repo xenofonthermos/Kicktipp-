@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-19T13:35:01.537Z",
+  "generatedAt": "2026-12-19T14:05:01.927Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -145,19 +145,19 @@
       "homeTeam": "FC Augsburg",
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
-        "home": 0.653,
-        "draw": 0.185,
-        "away": 0.161
+        "home": 0.641,
+        "draw": 0.192,
+        "away": 0.167
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.637,
+      "tipExpectedPoints": 1.608,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.47,
-        "ourProbability": 0.653,
-        "edgePct": 0.9
+        "bookmakerOdds": 1.5,
+        "ourProbability": 0.641,
+        "edgePct": 1
       },
       "homeForm": [
         "N",
@@ -188,19 +188,19 @@
       "homeTeam": "1. FSV Mainz 05",
       "awayTeam": "1. FC Köln",
       "probabilities": {
-        "home": 0.466,
-        "draw": 0.247,
-        "away": 0.286
+        "home": 0.446,
+        "draw": 0.253,
+        "away": 0.302
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.254,
+      "tipExpectedPoints": 1.205,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.05,
-        "ourProbability": 0.466,
-        "edgePct": 0.4
+        "bookmakerOdds": 2.15,
+        "ourProbability": 0.446,
+        "edgePct": 0.6
       },
       "homeForm": [
         "N",
@@ -231,18 +231,18 @@
       "homeTeam": "SV 07 Elversberg",
       "awayTeam": "Hamburger SV",
       "probabilities": {
-        "home": 0.545,
-        "draw": 0.23,
-        "away": 0.225
+        "home": 0.55,
+        "draw": 0.22,
+        "away": 0.229
       },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.404,
+      "tip": "2:1",
+      "tipExpectedPoints": 1.434,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.6,
-        "ourProbability": 0.225,
+        "bookmakerOdds": 4.5,
+        "ourProbability": 0.229,
         "edgePct": 1.9
       },
       "homeForm": [
