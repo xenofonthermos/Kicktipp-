@@ -4,9 +4,9 @@ Erstellt am 2026-12-20. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
-| Bundesliga | SC Freiburg – VfB Stuttgart | 1:0 | 48% / 26% / 26% |
-| Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 1:2 | 24% / 23% / 53% |
-| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 1:0 | 39% / 27% / 34% |
+| Bundesliga | SC Freiburg – VfB Stuttgart | 1:0 | 65% / 23% / 12% |
+| Bundesliga | 1. FC Union Berlin – TSG Hoffenheim | 0:1 | 23% / 23% / 55% |
+| Bundesliga | FC Schalke 04 – Borussia Mönchengladbach | 1:0 | 39% / 26% / 35% |
 | Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 59% / 20% / 21% |
 | Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 53% / 21% / 27% |
 | Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 58% / 20% / 22% |

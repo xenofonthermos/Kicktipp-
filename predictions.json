@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-20T14:05:03.231Z",
+  "generatedAt": "2026-12-20T15:35:02.373Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.478,
-        "draw": 0.259,
-        "away": 0.263
+        "home": 0.651,
+        "draw": 0.231,
+        "away": 0.118
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.339,
+      "tipExpectedPoints": 1.723,
       "valueBet": {
         "market": "1x2",
-        "selection": "Heimsieg",
+        "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2,
-        "ourProbability": 0.478,
-        "edgePct": 0.4
+        "bookmakerOdds": 9,
+        "ourProbability": 0.118,
+        "edgePct": 1.5
       },
       "homeForm": [
         "S",
@@ -131,12 +131,21 @@
         "S"
       ],
       "homeLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "J. Makengo",
+          "D. Scherhant",
+          "I. Matanović"
+        ]
       },
       "awayLineup": {
-        "confirmed": false,
-        "missingRegulars": []
+        "confirmed": true,
+        "missingRegulars": [
+          "J. Chabot",
+          "G. Prömel",
+          "D. Undav",
+          "R. Hendriks"
+        ]
       }
     },
     {
@@ -145,19 +154,19 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "TSG Hoffenheim",
       "probabilities": {
-        "home": 0.24,
-        "draw": 0.229,
-        "away": 0.532
+        "home": 0.226,
+        "draw": 0.228,
+        "away": 0.546
       },
-      "tip": "1:2",
-      "tipExpectedPoints": 1.393,
+      "tip": "0:1",
+      "tipExpectedPoints": 1.404,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.1,
-        "ourProbability": 0.24,
-        "edgePct": 0.8
+        "bookmakerOdds": 4.4,
+        "ourProbability": 0.226,
+        "edgePct": 1
       },
       "homeForm": [
         "N",
@@ -188,18 +197,18 @@
       "homeTeam": "FC Schalke 04",
       "awayTeam": "Borussia Mönchengladbach",
       "probabilities": {
-        "home": 0.392,
-        "draw": 0.267,
-        "away": 0.341
+        "home": 0.393,
+        "draw": 0.261,
+        "away": 0.346
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.099,
+      "tipExpectedPoints": 1.091,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.9,
-        "ourProbability": 0.341,
+        "bookmakerOdds": 2.85,
+        "ourProbability": 0.346,
         "edgePct": 1.4
       },
       "homeForm": [
@@ -360,18 +369,18 @@
       "homeTeam": "Eintracht Frankfurt",
       "awayTeam": "FC Schalke 04",
       "probabilities": {
-        "home": 0.621,
-        "draw": 0.196,
-        "away": 0.184
+        "home": 0.62,
+        "draw": 0.2,
+        "away": 0.18
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.558,
+      "tipExpectedPoints": 1.576,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 1.57,
-        "ourProbability": 0.621,
+        "ourProbability": 0.62,
         "edgePct": 1.6
       },
       "homeForm": [
