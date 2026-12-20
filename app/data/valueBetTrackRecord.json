@@ -2019,7 +2019,9 @@
       "edgePct": 1,
       "recordedAt": "2026-12-19T17:05:01.859Z",
       "matchId": 83274,
-      "status": "pending"
+      "status": "lost",
+      "actualScore": "2:0",
+      "profitUnits": -1
     },
     "83275": {
       "league": "Bundesliga",
@@ -2049,7 +2051,7 @@
       "bookmakerOdds": 1.97,
       "ourProbability": 0.484,
       "edgePct": 0.3,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83276,
       "status": "pending"
     },
@@ -2098,7 +2100,7 @@
       "bookmakerOdds": 4,
       "ourProbability": 0.245,
       "edgePct": 0.8,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83279,
       "status": "pending"
     },
@@ -2113,7 +2115,7 @@
       "bookmakerOdds": 3.1,
       "ourProbability": 0.321,
       "edgePct": 1.6,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83280,
       "status": "pending"
     },
@@ -2142,10 +2144,10 @@
       "market": "1x2",
       "selection": "Heimsieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 1.57,
-      "ourProbability": 0.612,
+      "bookmakerOdds": 1.6,
+      "ourProbability": 0.6,
       "edgePct": 0.8,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83282,
       "status": "pending"
     },
@@ -2160,7 +2162,7 @@
       "bookmakerOdds": 4.7,
       "ourProbability": 0.205,
       "edgePct": 0.3,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83283,
       "status": "pending"
     },
@@ -2175,7 +2177,7 @@
       "bookmakerOdds": 1.67,
       "ourProbability": 0.579,
       "edgePct": 1.1,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83284,
       "status": "pending"
     },
@@ -2187,10 +2189,10 @@
       "market": "1x2",
       "selection": "Heimsieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 1.55,
-      "ourProbability": 0.627,
-      "edgePct": 1.5,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "bookmakerOdds": 1.57,
+      "ourProbability": 0.621,
+      "edgePct": 1.6,
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83285,
       "status": "pending"
     },
@@ -2205,7 +2207,7 @@
       "bookmakerOdds": 7.5,
       "ourProbability": 0.132,
       "edgePct": 0.5,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83286,
       "status": "pending"
     },
@@ -2217,10 +2219,10 @@
       "market": "1x2",
       "selection": "Heimsieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 5.3,
-      "ourProbability": 0.183,
-      "edgePct": 0.4,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "bookmakerOdds": 5.8,
+      "ourProbability": 0.169,
+      "edgePct": 0.5,
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83287,
       "status": "pending"
     },
@@ -2235,7 +2237,7 @@
       "bookmakerOdds": 2.2,
       "ourProbability": 0.437,
       "edgePct": 0.6,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83288,
       "status": "pending"
     },
@@ -2250,7 +2252,7 @@
       "bookmakerOdds": 4.7,
       "ourProbability": 0.205,
       "edgePct": 0.3,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83289,
       "status": "pending"
     },
@@ -2262,10 +2264,10 @@
       "market": "1x2",
       "selection": "Auswärtssieg",
       "bookmaker": "Tipico",
-      "bookmakerOdds": 1.62,
-      "ourProbability": 0.593,
-      "edgePct": 0.9,
-      "recordedAt": "2026-12-19T17:05:01.859Z",
+      "bookmakerOdds": 1.55,
+      "ourProbability": 0.621,
+      "edgePct": 0.8,
+      "recordedAt": "2026-12-20T04:06:23.823Z",
       "matchId": 83290,
       "status": "pending"
     }
