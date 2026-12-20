@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-20T15:35:02.373Z",
+  "generatedAt": "2026-12-20T16:05:02.930Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "SC Freiburg",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.651,
-        "draw": 0.231,
-        "away": 0.118
+        "home": 0.281,
+        "draw": 0.509,
+        "away": 0.21
       },
-      "tip": "1:0",
-      "tipExpectedPoints": 1.723,
+      "tip": "0:0",
+      "tipExpectedPoints": 1.883,
       "valueBet": {
         "market": "1x2",
-        "selection": "Auswärtssieg",
+        "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 9,
-        "ourProbability": 0.118,
-        "edgePct": 1.5
+        "bookmakerOdds": 3.6,
+        "ourProbability": 0.281,
+        "edgePct": 2.6
       },
       "homeForm": [
         "S",
@@ -142,8 +142,6 @@
         "confirmed": true,
         "missingRegulars": [
           "J. Chabot",
-          "G. Prömel",
-          "D. Undav",
           "R. Hendriks"
         ]
       }
@@ -154,18 +152,18 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "TSG Hoffenheim",
       "probabilities": {
-        "home": 0.226,
-        "draw": 0.228,
-        "away": 0.546
+        "home": 0.221,
+        "draw": 0.224,
+        "away": 0.555
       },
-      "tip": "0:1",
-      "tipExpectedPoints": 1.404,
+      "tip": "1:2",
+      "tipExpectedPoints": 1.447,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.4,
-        "ourProbability": 0.226,
+        "bookmakerOdds": 4.5,
+        "ourProbability": 0.221,
         "edgePct": 1
       },
       "homeForm": [

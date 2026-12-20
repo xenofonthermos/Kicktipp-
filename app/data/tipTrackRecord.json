@@ -4390,11 +4390,11 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "TSG Hoffenheim",
       "kickoffUtc": "2026-12-20T16:30:00.000Z",
-      "tip": "0:1",
+      "tip": "1:2",
       "probabilities": {
-        "home": 0.226,
-        "draw": 0.228,
-        "away": 0.546
+        "home": 0.221,
+        "draw": 0.224,
+        "away": 0.555
       },
       "baselines": {
         "immer21": "2:1",
@@ -4407,16 +4407,16 @@
         "away": 0.435
       },
       "marketProbabilities": {
-        "home": 0.216,
-        "draw": 0.226,
-        "away": 0.558
+        "home": 0.211,
+        "draw": 0.221,
+        "away": 0.568
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83279,
       "status": "pending"
     },
@@ -4451,7 +4451,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83280,
       "status": "pending"
     },
@@ -4528,7 +4528,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83282,
       "status": "pending"
     },
@@ -4563,7 +4563,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83283,
       "status": "pending"
     },
@@ -4598,7 +4598,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83284,
       "status": "pending"
     },
@@ -4633,7 +4633,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83285,
       "status": "pending"
     },
@@ -4668,7 +4668,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83286,
       "status": "pending"
     },
@@ -4703,7 +4703,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83287,
       "status": "pending"
     },
@@ -4738,7 +4738,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83288,
       "status": "pending"
     },
@@ -4773,7 +4773,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83289,
       "status": "pending"
     },
@@ -4808,7 +4808,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 83290,
       "status": "pending"
     },
@@ -5382,7 +5382,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-20T15:35:02.373Z",
+      "recordedAt": "2026-12-20T16:05:02.930Z",
       "matchId": 84916,
       "status": "pending"
     }
