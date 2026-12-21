@@ -12,7 +12,7 @@ Erstellt am 2026-12-21. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 18% / 19% / 63% |
 | Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 13% / 15% / 72% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 2:1 | 61% / 20% / 19% |
-| Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 17% / 18% / 65% |
+| Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 16% / 19% / 65% |
 | 3. Liga | TSV Havelse – Fortuna Düsseldorf | 2:1 | 47% / 24% / 29% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
