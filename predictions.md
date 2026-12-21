@@ -9,7 +9,7 @@ Erstellt am 2026-12-21. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 58% / 20% / 22% |
 | Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 62% / 20% / 18% |
 | Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 30% / 26% / 44% |
-| Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 18% / 19% / 63% |
+| Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 19% / 19% / 62% |
 | Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 13% / 15% / 72% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 2:1 | 61% / 20% / 19% |
 | Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 16% / 19% / 65% |
