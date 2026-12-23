@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-23T02:29:05.017Z",
+  "generatedAt": "2026-12-23T10:15:58.064Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -231,18 +231,18 @@
       "homeTeam": "Eintracht Frankfurt",
       "awayTeam": "FC Schalke 04",
       "probabilities": {
-        "home": 0.62,
-        "draw": 0.196,
-        "away": 0.184
+        "home": 0.627,
+        "draw": 0.192,
+        "away": 0.181
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.558,
+      "tipExpectedPoints": 1.588,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.57,
-        "ourProbability": 0.62,
+        "bookmakerOdds": 1.55,
+        "ourProbability": 0.627,
         "edgePct": 1.5
       },
       "homeForm": [
