@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-23T10:15:58.064Z",
+  "generatedAt": "2026-12-23T17:23:49.260Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -145,9 +145,9 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.529,
+        "home": 0.522,
         "draw": 0.205,
-        "away": 0.266
+        "away": 0.273
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.356,
@@ -157,7 +157,7 @@
         "bookmaker": "Tipico",
         "bookmakerOdds": 4.7,
         "ourProbability": 0.205,
-        "edgePct": 0.4
+        "edgePct": 0.3
       },
       "homeForm": [
         "U",
@@ -188,19 +188,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "SV 07 Elversberg",
       "probabilities": {
-        "home": 0.58,
-        "draw": 0.202,
-        "away": 0.218
+        "home": 0.602,
+        "draw": 0.194,
+        "away": 0.204
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.472,
+      "tipExpectedPoints": 1.519,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.67,
-        "ourProbability": 0.58,
-        "edgePct": 1.2
+        "bookmakerOdds": 1.6,
+        "ourProbability": 0.602,
+        "edgePct": 1
       },
       "homeForm": [
         "N",
