@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-24T03:22:16.916Z",
+  "generatedAt": "2026-12-24T10:42:13.009Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -188,19 +188,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "SV 07 Elversberg",
       "probabilities": {
-        "home": 0.595,
-        "draw": 0.201,
+        "home": 0.602,
+        "draw": 0.194,
         "away": 0.204
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.507,
+      "tipExpectedPoints": 1.519,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.62,
-        "ourProbability": 0.595,
-        "edgePct": 1.1
+        "bookmakerOdds": 1.6,
+        "ourProbability": 0.602,
+        "edgePct": 1
       },
       "homeForm": [
         "N",
