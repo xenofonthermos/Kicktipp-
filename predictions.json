@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-24T10:42:13.009Z",
+  "generatedAt": "2026-12-24T17:47:33.579Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -317,9 +317,9 @@
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.179,
-        "draw": 0.19,
-        "away": 0.631
+        "home": 0.175,
+        "draw": 0.187,
+        "away": 0.638
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.567,
@@ -327,9 +327,9 @@
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.52,
-        "ourProbability": 0.631,
-        "edgePct": 0.7
+        "bookmakerOdds": 1.5,
+        "ourProbability": 0.638,
+        "edgePct": 0.6
       },
       "homeForm": [
         "N",
