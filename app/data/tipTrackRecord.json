@@ -4549,7 +4549,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83282,
       "status": "pending"
     },
@@ -4584,7 +4584,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83283,
       "status": "pending"
     },
@@ -4595,8 +4595,8 @@
       "kickoffUtc": "2027-01-09T14:30:00.000Z",
       "tip": "2:1",
       "probabilities": {
-        "home": 0.602,
-        "draw": 0.194,
+        "home": 0.595,
+        "draw": 0.201,
         "away": 0.204
       },
       "baselines": {
@@ -4610,16 +4610,16 @@
         "away": 0.146
       },
       "marketProbabilities": {
-        "home": 0.592,
-        "draw": 0.197,
-        "away": 0.211
+        "home": 0.584,
+        "draw": 0.206,
+        "away": 0.21
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83284,
       "status": "pending"
     },
@@ -4654,7 +4654,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83285,
       "status": "pending"
     },
@@ -4689,7 +4689,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83286,
       "status": "pending"
     },
@@ -4724,7 +4724,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83287,
       "status": "pending"
     },
@@ -4735,9 +4735,9 @@
       "kickoffUtc": "2027-01-09T14:30:00.000Z",
       "tip": "0:1",
       "probabilities": {
-        "home": 0.302,
-        "draw": 0.26,
-        "away": 0.438
+        "home": 0.294,
+        "draw": 0.267,
+        "away": 0.439
       },
       "baselines": {
         "immer21": "2:1",
@@ -4750,16 +4750,16 @@
         "away": 0.501
       },
       "marketProbabilities": {
-        "home": 0.306,
-        "draw": 0.263,
-        "away": 0.431
+        "home": 0.297,
+        "draw": 0.271,
+        "away": 0.432
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83288,
       "status": "pending"
     },
@@ -4768,11 +4768,11 @@
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "1. FC Union Berlin",
       "kickoffUtc": "2027-01-10T14:30:00.000Z",
-      "tip": "2:1",
+      "tip": "1:0",
       "probabilities": {
-        "home": 0.609,
-        "draw": 0.198,
-        "away": 0.193
+        "home": 0.608,
+        "draw": 0.205,
+        "away": 0.186
       },
       "baselines": {
         "immer21": "2:1",
@@ -4786,15 +4786,15 @@
       },
       "marketProbabilities": {
         "home": 0.612,
-        "draw": 0.198,
-        "away": 0.19
+        "draw": 0.206,
+        "away": 0.182
       },
       "params": {
         "goalScale": 1,
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83289,
       "status": "pending"
     },
@@ -4829,7 +4829,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 83290,
       "status": "pending"
     },
@@ -5441,7 +5441,7 @@
         "drawFactor": 1,
         "marketBlendWeight": 0.9
       },
-      "recordedAt": "2026-12-23T17:23:49.260Z",
+      "recordedAt": "2026-12-24T03:22:16.916Z",
       "matchId": 84931,
       "status": "pending"
     }

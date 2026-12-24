@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-23T17:23:49.260Z",
+  "generatedAt": "2026-12-24T03:22:16.916Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -188,19 +188,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "SV 07 Elversberg",
       "probabilities": {
-        "home": 0.602,
-        "draw": 0.194,
+        "home": 0.595,
+        "draw": 0.201,
         "away": 0.204
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.519,
+      "tipExpectedPoints": 1.507,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.6,
-        "ourProbability": 0.602,
-        "edgePct": 1
+        "bookmakerOdds": 1.62,
+        "ourProbability": 0.595,
+        "edgePct": 1.1
       },
       "homeForm": [
         "N",
@@ -274,18 +274,18 @@
       "homeTeam": "1. FC Köln",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.302,
-        "draw": 0.26,
-        "away": 0.438
+        "home": 0.294,
+        "draw": 0.267,
+        "away": 0.439
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.205,
+      "tipExpectedPoints": 1.219,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 2.2,
-        "ourProbability": 0.438,
+        "ourProbability": 0.439,
         "edgePct": 0.7
       },
       "homeForm": [
@@ -403,19 +403,19 @@
       "homeTeam": "SV Werder Bremen",
       "awayTeam": "1. FC Union Berlin",
       "probabilities": {
-        "home": 0.609,
-        "draw": 0.198,
-        "away": 0.193
+        "home": 0.608,
+        "draw": 0.205,
+        "away": 0.186
       },
-      "tip": "2:1",
-      "tipExpectedPoints": 1.539,
+      "tip": "1:0",
+      "tipExpectedPoints": 1.54,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 5,
-        "ourProbability": 0.193,
-        "edgePct": 0.3
+        "bookmakerOdds": 5.2,
+        "ourProbability": 0.186,
+        "edgePct": 0.4
       },
       "homeForm": [
         "S",
