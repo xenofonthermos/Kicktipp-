@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-24T17:47:33.579Z",
+  "generatedAt": "2026-12-25T03:10:53.025Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -102,19 +102,19 @@
       "homeTeam": "Borussia Dortmund",
       "awayTeam": "1. FSV Mainz 05",
       "probabilities": {
-        "home": 0.593,
-        "draw": 0.202,
-        "away": 0.205
+        "home": 0.584,
+        "draw": 0.211,
+        "away": 0.206
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.507,
+      "tipExpectedPoints": 1.487,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.62,
-        "ourProbability": 0.593,
-        "edgePct": 0.9
+        "bookmakerOdds": 1.65,
+        "ourProbability": 0.584,
+        "edgePct": 1
       },
       "homeForm": [
         "S",
