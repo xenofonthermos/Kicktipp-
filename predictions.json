@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-26T03:05:39.146Z",
+  "generatedAt": "2026-12-26T10:10:53.743Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -446,19 +446,19 @@
       "homeTeam": "Hamburger SV",
       "awayTeam": "Bayer 04 Leverkusen",
       "probabilities": {
-        "home": 0.164,
-        "draw": 0.19,
-        "away": 0.646
+        "home": 0.159,
+        "draw": 0.183,
+        "away": 0.658
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.588,
+      "tipExpectedPoints": 1.615,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 6,
-        "ourProbability": 0.164,
-        "edgePct": 0.6
+        "bookmakerOdds": 6.2,
+        "ourProbability": 0.159,
+        "edgePct": 0.7
       },
       "homeForm": [
         "N",
