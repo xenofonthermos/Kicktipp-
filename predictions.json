@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-25T17:49:02.576Z",
+  "generatedAt": "2026-12-26T03:05:39.146Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -188,19 +188,19 @@
       "homeTeam": "TSG Hoffenheim",
       "awayTeam": "SV 07 Elversberg",
       "probabilities": {
-        "home": 0.602,
-        "draw": 0.194,
+        "home": 0.595,
+        "draw": 0.201,
         "away": 0.204
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.519,
+      "tipExpectedPoints": 1.507,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.6,
-        "ourProbability": 0.602,
-        "edgePct": 1
+        "bookmakerOdds": 1.62,
+        "ourProbability": 0.595,
+        "edgePct": 1.1
       },
       "homeForm": [
         "N",
@@ -317,19 +317,19 @@
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.175,
-        "draw": 0.187,
-        "away": 0.638
+        "home": 0.162,
+        "draw": 0.18,
+        "away": 0.658
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.567,
+      "tipExpectedPoints": 1.615,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 1.5,
-        "ourProbability": 0.638,
-        "edgePct": 0.6
+        "bookmakerOdds": 1.45,
+        "ourProbability": 0.658,
+        "edgePct": 0.4
       },
       "homeForm": [
         "N",
