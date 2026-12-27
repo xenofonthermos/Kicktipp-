@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-27T07:19:51.826Z",
+  "generatedAt": "2026-12-27T14:39:34.448Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -103,11 +103,11 @@
       "awayTeam": "1. FSV Mainz 05",
       "probabilities": {
         "home": 0.584,
-        "draw": 0.206,
-        "away": 0.21
+        "draw": 0.211,
+        "away": 0.206
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.472,
+      "tipExpectedPoints": 1.487,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
@@ -361,11 +361,11 @@
       "awayTeam": "FC Bayern München",
       "probabilities": {
         "home": 0.131,
-        "draw": 0.149,
-        "away": 0.721
+        "draw": 0.159,
+        "away": 0.71
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.668,
+      "tipExpectedPoints": 1.679,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",

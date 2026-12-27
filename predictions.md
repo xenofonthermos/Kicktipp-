@@ -10,7 +10,7 @@ Erstellt am 2026-12-27. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 63% / 19% / 18% |
 | Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 27% / 44% |
 | Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 16% / 18% / 66% |
-| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 13% / 15% / 72% |
+| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 13% / 16% / 71% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 1:0 | 61% / 21% / 19% |
 | Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 16% / 18% / 66% |
 | 3. Liga | TSV Havelse – Fortuna Düsseldorf | 2:1 | 47% / 24% / 29% |
