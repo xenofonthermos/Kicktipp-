@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-26T16:27:57.981Z",
+  "generatedAt": "2026-12-27T00:53:14.537Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -103,11 +103,11 @@
       "awayTeam": "1. FSV Mainz 05",
       "probabilities": {
         "home": 0.584,
-        "draw": 0.211,
-        "away": 0.206
+        "draw": 0.206,
+        "away": 0.21
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.487,
+      "tipExpectedPoints": 1.472,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
@@ -145,18 +145,18 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.522,
-        "draw": 0.205,
+        "home": 0.514,
+        "draw": 0.213,
         "away": 0.273
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.356,
+      "tipExpectedPoints": 1.33,
       "valueBet": {
         "market": "1x2",
         "selection": "Remis",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.7,
-        "ourProbability": 0.205,
+        "bookmakerOdds": 4.5,
+        "ourProbability": 0.213,
         "edgePct": 0.3
       },
       "homeForm": [
