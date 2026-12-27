@@ -5,7 +5,7 @@ Erstellt am 2026-12-27. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
 | Bundesliga | Borussia Dortmund – 1. FSV Mainz 05 | 2:1 | 58% / 21% / 21% |
-| Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 51% / 21% / 27% |
+| Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 52% / 21% / 27% |
 | Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 60% / 20% / 20% |
 | Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 63% / 19% / 18% |
 | Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 27% / 44% |

@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-27T00:53:14.537Z",
+  "generatedAt": "2026-12-27T07:19:51.826Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -145,18 +145,18 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.514,
-        "draw": 0.213,
+        "home": 0.522,
+        "draw": 0.205,
         "away": 0.273
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.33,
+      "tipExpectedPoints": 1.356,
       "valueBet": {
         "market": "1x2",
         "selection": "Remis",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.5,
-        "ourProbability": 0.213,
+        "bookmakerOdds": 4.7,
+        "ourProbability": 0.205,
         "edgePct": 0.3
       },
       "homeForm": [
@@ -446,9 +446,9 @@
       "homeTeam": "Hamburger SV",
       "awayTeam": "Bayer 04 Leverkusen",
       "probabilities": {
-        "home": 0.159,
-        "draw": 0.183,
-        "away": 0.658
+        "home": 0.16,
+        "draw": 0.181,
+        "away": 0.66
       },
       "tip": "1:2",
       "tipExpectedPoints": 1.615,
@@ -457,7 +457,7 @@
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 6.2,
-        "ourProbability": 0.159,
+        "ourProbability": 0.16,
         "edgePct": 0.7
       },
       "homeForm": [
