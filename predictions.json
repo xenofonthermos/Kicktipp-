@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 14,
   "nextMatchday": 15,
-  "generatedAt": "2026-12-29T01:57:21.536Z",
+  "generatedAt": "2026-12-29T09:41:47.890Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -145,18 +145,18 @@
       "homeTeam": "VfB Stuttgart",
       "awayTeam": "FC Augsburg",
       "probabilities": {
-        "home": 0.522,
-        "draw": 0.205,
-        "away": 0.273
+        "home": 0.521,
+        "draw": 0.213,
+        "away": 0.266
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.356,
+      "tipExpectedPoints": 1.369,
       "valueBet": {
         "market": "1x2",
-        "selection": "Remis",
+        "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.7,
-        "ourProbability": 0.205,
+        "bookmakerOdds": 3.6,
+        "ourProbability": 0.266,
         "edgePct": 0.3
       },
       "homeForm": [
@@ -317,12 +317,12 @@
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.162,
-        "draw": 0.18,
+        "home": 0.164,
+        "draw": 0.177,
         "away": 0.658
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.615,
+      "tipExpectedPoints": 1.593,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
