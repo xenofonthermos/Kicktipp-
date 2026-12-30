@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 15,
   "nextMatchday": 16,
-  "generatedAt": "2026-12-30T15:15:10.193Z",
+  "generatedAt": "2026-12-30T21:27:26.996Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -360,18 +360,18 @@
       "homeTeam": "Borussia Mönchengladbach",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.131,
-        "draw": 0.159,
-        "away": 0.71
+        "home": 0.124,
+        "draw": 0.155,
+        "away": 0.721
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.679,
+      "tipExpectedPoints": 1.695,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 7.5,
-        "ourProbability": 0.131,
+        "bookmakerOdds": 8,
+        "ourProbability": 0.124,
         "edgePct": 0.5
       },
       "homeForm": [
@@ -790,19 +790,19 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
-        "home": 0.413,
-        "draw": 0.256,
-        "away": 0.331
+        "home": 0.423,
+        "draw": 0.251,
+        "away": 0.327
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.153,
+      "tipExpectedPoints": 1.143,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.4,
-        "ourProbability": 0.413,
-        "edgePct": 1.9
+        "bookmakerOdds": 2.35,
+        "ourProbability": 0.423,
+        "edgePct": 1.8
       },
       "homeForm": [
         "N",
