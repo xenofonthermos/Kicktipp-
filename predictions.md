@@ -1,6 +1,6 @@
 # Bundesliga-Prognose – Spieltag 15–16
 
-Erstellt am 2026-12-30. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
+Erstellt am 2026-12-31. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr – reiner Unterhaltungswert.
 
 | Liga | Spiel | Tipp | Heim% / Remis% / Auswärts% |
 | --- | --- | --- | --- |
@@ -13,14 +13,14 @@ Erstellt am 2026-12-30. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 12% / 16% / 72% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 1:0 | 61% / 21% / 19% |
 | Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 16% / 18% / 66% |
-| Bundesliga | RB Leipzig – VfB Stuttgart | 2:1 | 57% / 20% / 23% |
+| Bundesliga | RB Leipzig – VfB Stuttgart | 2:1 | 58% / 20% / 22% |
 | Bundesliga | FC Augsburg – Borussia Mönchengladbach | 2:1 | 56% / 21% / 22% |
 | Bundesliga | 1. FSV Mainz 05 – TSG Hoffenheim | 0:1 | 35% / 26% / 39% |
 | Bundesliga | 1. FC Köln – Borussia Dortmund | 0:1 | 28% / 25% / 47% |
 | Bundesliga | SV 07 Elversberg – Eintracht Frankfurt | 2:1 | 37% / 24% / 39% |
 | Bundesliga | FC Bayern München – Bayer 04 Leverkusen | 2:1 | 57% / 20% / 24% |
 | Bundesliga | SC Freiburg – Hamburger SV | 2:1 | 68% / 18% / 14% |
-| Bundesliga | 1. FC Union Berlin – SC Paderborn 07 | 1:0 | 42% / 25% / 33% |
+| Bundesliga | 1. FC Union Berlin – SC Paderborn 07 | 1:0 | 41% / 26% / 34% |
 | Bundesliga | FC Schalke 04 – SV Werder Bremen | 0:1 | 37% / 25% / 38% |
 | 3. Liga | TSV Havelse – Fortuna Düsseldorf | 2:1 | 47% / 24% / 29% |
 

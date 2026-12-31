@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 15,
   "nextMatchday": 16,
-  "generatedAt": "2026-12-30T21:27:26.996Z",
+  "generatedAt": "2026-12-31T11:08:44.283Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -317,12 +317,12 @@
       "homeTeam": "SC Paderborn 07",
       "awayTeam": "RB Leipzig",
       "probabilities": {
-        "home": 0.164,
-        "draw": 0.177,
+        "home": 0.162,
+        "draw": 0.18,
         "away": 0.658
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.593,
+      "tipExpectedPoints": 1.615,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
@@ -489,19 +489,19 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.57,
+        "home": 0.58,
         "draw": 0.196,
-        "away": 0.234
+        "away": 0.224
       },
       "tip": "2:1",
-      "tipExpectedPoints": 1.44,
+      "tipExpectedPoints": 1.47,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.1,
-        "ourProbability": 0.234,
-        "edgePct": 0.3
+        "bookmakerOdds": 4.3,
+        "ourProbability": 0.224,
+        "edgePct": 0.4
       },
       "homeForm": [
         "S",
@@ -790,19 +790,19 @@
       "homeTeam": "1. FC Union Berlin",
       "awayTeam": "SC Paderborn 07",
       "probabilities": {
-        "home": 0.423,
-        "draw": 0.251,
-        "away": 0.327
+        "home": 0.407,
+        "draw": 0.256,
+        "away": 0.337
       },
       "tip": "1:0",
-      "tipExpectedPoints": 1.143,
+      "tipExpectedPoints": 1.153,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 2.35,
-        "ourProbability": 0.423,
-        "edgePct": 1.8
+        "bookmakerOdds": 2.45,
+        "ourProbability": 0.407,
+        "edgePct": 2
       },
       "homeForm": [
         "N",
