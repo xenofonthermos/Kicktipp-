@@ -13,7 +13,7 @@ Erstellt am 2026-12-31. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 12% / 16% / 72% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 1:0 | 61% / 21% / 19% |
 | Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 16% / 18% / 66% |
-| Bundesliga | RB Leipzig – VfB Stuttgart | 2:1 | 58% / 20% / 22% |
+| Bundesliga | RB Leipzig – VfB Stuttgart | 2:1 | 59% / 19% / 23% |
 | Bundesliga | FC Augsburg – Borussia Mönchengladbach | 2:1 | 56% / 21% / 22% |
 | Bundesliga | 1. FSV Mainz 05 – TSG Hoffenheim | 0:1 | 35% / 26% / 39% |
 | Bundesliga | 1. FC Köln – Borussia Dortmund | 0:1 | 28% / 25% / 47% |

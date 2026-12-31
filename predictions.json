@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 15,
   "nextMatchday": 16,
-  "generatedAt": "2026-12-31T11:08:44.283Z",
+  "generatedAt": "2026-12-31T18:50:49.718Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -489,18 +489,18 @@
       "homeTeam": "RB Leipzig",
       "awayTeam": "VfB Stuttgart",
       "probabilities": {
-        "home": 0.58,
-        "draw": 0.196,
-        "away": 0.224
+        "home": 0.585,
+        "draw": 0.186,
+        "away": 0.229
       },
       "tip": "2:1",
       "tipExpectedPoints": 1.47,
       "valueBet": {
         "market": "1x2",
-        "selection": "Auswärtssieg",
+        "selection": "Remis",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 4.3,
-        "ourProbability": 0.224,
+        "bookmakerOdds": 5.2,
+        "ourProbability": 0.186,
         "edgePct": 0.4
       },
       "homeForm": [
