@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 15,
   "nextMatchday": 16,
-  "generatedAt": "2027-01-01T17:31:16.734Z",
+  "generatedAt": "2027-01-01T23:47:19.769Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -360,18 +360,18 @@
       "homeTeam": "Borussia Mönchengladbach",
       "awayTeam": "FC Bayern München",
       "probabilities": {
-        "home": 0.124,
-        "draw": 0.155,
-        "away": 0.721
+        "home": 0.127,
+        "draw": 0.16,
+        "away": 0.713
       },
       "tip": "1:2",
-      "tipExpectedPoints": 1.695,
+      "tipExpectedPoints": 1.705,
       "valueBet": {
         "market": "1x2",
         "selection": "Heimsieg",
         "bookmaker": "Tipico",
-        "bookmakerOdds": 8,
-        "ourProbability": 0.124,
+        "bookmakerOdds": 7.8,
+        "ourProbability": 0.127,
         "edgePct": 0.5
       },
       "homeForm": [
@@ -833,12 +833,12 @@
       "homeTeam": "FC Schalke 04",
       "awayTeam": "SV Werder Bremen",
       "probabilities": {
-        "home": 0.365,
-        "draw": 0.251,
+        "home": 0.352,
+        "draw": 0.265,
         "away": 0.383
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.032,
+      "tipExpectedPoints": 1.091,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",

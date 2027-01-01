@@ -10,7 +10,7 @@ Erstellt am 2027-01-01. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 63% / 19% / 18% |
 | Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 27% / 44% |
 | Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 16% / 18% / 66% |
-| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 12% / 16% / 72% |
+| Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 13% / 16% / 71% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 1:0 | 61% / 21% / 19% |
 | Bundesliga | Hamburger SV – Bayer 04 Leverkusen | 1:2 | 16% / 18% / 66% |
 | Bundesliga | RB Leipzig – VfB Stuttgart | 2:1 | 59% / 19% / 23% |
@@ -21,7 +21,7 @@ Erstellt am 2027-01-01. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | FC Bayern München – Bayer 04 Leverkusen | 2:1 | 57% / 20% / 24% |
 | Bundesliga | SC Freiburg – Hamburger SV | 2:1 | 68% / 18% / 14% |
 | Bundesliga | 1. FC Union Berlin – SC Paderborn 07 | 1:0 | 41% / 26% / 34% |
-| Bundesliga | FC Schalke 04 – SV Werder Bremen | 0:1 | 37% / 25% / 38% |
+| Bundesliga | FC Schalke 04 – SV Werder Bremen | 0:1 | 35% / 27% / 38% |
 | 3. Liga | TSV Havelse – Fortuna Düsseldorf | 2:1 | 47% / 24% / 29% |
 
 ## Elo-Tabelle (Modellwert, keine offizielle Tabelle)
