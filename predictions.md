@@ -8,7 +8,7 @@ Erstellt am 2027-01-01. Elo-basierte Tippempfehlung für Kicktipp, ohne Gewähr 
 | Bundesliga | VfB Stuttgart – FC Augsburg | 2:1 | 52% / 21% / 27% |
 | Bundesliga | TSG Hoffenheim – SV 07 Elversberg | 2:1 | 60% / 19% / 20% |
 | Bundesliga | Eintracht Frankfurt – FC Schalke 04 | 2:1 | 63% / 19% / 18% |
-| Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 30% / 26% / 44% |
+| Bundesliga | 1. FC Köln – SC Freiburg | 0:1 | 29% / 27% / 44% |
 | Bundesliga | SC Paderborn 07 – RB Leipzig | 1:2 | 16% / 18% / 66% |
 | Bundesliga | Borussia Mönchengladbach – FC Bayern München | 1:2 | 12% / 16% / 72% |
 | Bundesliga | SV Werder Bremen – 1. FC Union Berlin | 1:0 | 61% / 21% / 19% |
