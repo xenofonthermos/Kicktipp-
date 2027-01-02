@@ -2,7 +2,7 @@
   "season": 2026,
   "matchday": 15,
   "nextMatchday": 16,
-  "generatedAt": "2027-01-01T23:47:19.769Z",
+  "generatedAt": "2027-01-02T06:35:28.093Z",
   "eloRanking": [
     {
       "rank": 1,
@@ -274,18 +274,18 @@
       "homeTeam": "1. FC Köln",
       "awayTeam": "SC Freiburg",
       "probabilities": {
-        "home": 0.294,
-        "draw": 0.267,
-        "away": 0.439
+        "home": 0.302,
+        "draw": 0.26,
+        "away": 0.438
       },
       "tip": "0:1",
-      "tipExpectedPoints": 1.219,
+      "tipExpectedPoints": 1.205,
       "valueBet": {
         "market": "1x2",
         "selection": "Auswärtssieg",
         "bookmaker": "Tipico",
         "bookmakerOdds": 2.2,
-        "ourProbability": 0.439,
+        "ourProbability": 0.438,
         "edgePct": 0.7
       },
       "homeForm": [
